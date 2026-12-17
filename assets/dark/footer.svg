@@ -3,9 +3,8 @@
     text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
 
     @keyframes pushFill {
-      0% { opacity: 0.14; }
-      18%, 76% { opacity: 1; }
-      92%, 100% { opacity: 0.14; }
+      0%, 100% { opacity: 0.32; }
+      50% { opacity: 1; }
     }
     .push-sq { animation: pushFill 5.5s ease-in-out infinite; }
     
@@ -41,6 +40,6 @@
   <rect class="push-sq" x="515" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:3.00s"/>
   <rect class="push-sq" x="526" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:3.12s"/>
   <rect class="push-sq" x="537" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:3.24s"/>
-  <text x="22" y="54" fill="#8B949E" font-size="11">Writing objects: 100% (42/42), done.</text>
-  <text x="818" y="54" fill="#FF7900" font-size="11" font-weight="600" text-anchor="end">BUILD · DEBUG · UNDERSTAND · IMPROVE</text>
+  <text x="22" y="54" fill="#9BA3AE" font-size="11">SirGusttavo · Software Development, Automation &amp; AI Systems</text>
+  <text x="818" y="54" fill="#FF7900" font-size="11" font-weight="700" text-anchor="end">EXPLORE · DISCOVER · BUILD</text>
 </svg>

@@ -1,8 +1,8 @@
 {
   "username": "SirGusttavo",
   "display_name": "GUSTAVO",
-  "tagline": "Building systems, not just scripts. Back-end · Automation · AI",
-  "subline": "UNDERSTAND · BUILD · INTEGRATE · IMPROVE",
+  "tagline": "Software Development · Process Automation · AI & Data Engineering",
+  "subline": "BUILDING GOVERNED AI SYSTEMS, INDUSTRIAL AUTOMATION & INTERACTIVE INTERFACES",
   "avatar_path": "assets/source/avatar.jpg",
   "accent": {
     "dark": "#FF7900",
@@ -12,156 +12,145 @@
     {
       "hash": "7a3f9c1",
       "ref": "(HEAD -> main)",
-      "message": "Building SYNAPSE — autonomous AI workspace & multi-agent orchestration",
-      "date": "Now"
+      "message": "Building SYNAPSE — governed AI workspace & multi-agent runtime",
+      "date": "Active"
     },
     {
       "hash": "5e1b4d8",
       "ref": "",
-      "message": "Expanding in Back-end, TypeScript, Node.js, SQL, APIs & AI systems",
-      "date": "2026"
+      "message": "Shipped The Cube — interactive 3D portfolio with Next.js & Three.js",
+      "date": "Live"
     },
     {
       "hash": "3c9e2a4",
       "ref": "",
-      "message": "Shipped The Cube — interactive 3D developer portfolio with Next.js",
-      "date": "2026"
+      "message": "Data Science undergrad · focusing on software architecture & AI",
+      "date": "2026–2028"
     },
     {
       "hash": "2f8d0b6",
       "ref": "",
-      "message": "Built FLOW — Python suite for SAP GUI, Selenium & data workflows",
-      "date": "2026"
+      "message": "Process Automation at Suzano S.A. — FLOW & VISCONF (5th Summit PRO+)",
+      "date": "2025–2026"
     },
     {
       "hash": "1a4c7e2",
       "ref": "",
-      "message": "Init: Industrial process automation, Python & system integration",
+      "message": "Industrial Automation technician · Python, SAP GUI & system integration",
       "date": "Origin"
     }
   ],
-  "stack": [
+  "stack_categories": [
     {
-      "name": "Python",
-      "key": "python"
+      "title": "Languages",
+      "items": ["Python", "TypeScript", "SQL", "Java (basics)", "VBA"]
     },
     {
-      "name": "TypeScript",
-      "key": "typescript"
+      "title": "Backend & APIs",
+      "items": ["Node.js", "Next.js API", "MCP (STDIO)", "REST APIs", "Zod"]
     },
     {
-      "name": "JavaScript",
-      "key": "javascript"
+      "title": "Databases & Data",
+      "items": ["SQLite", "MySQL", "pandas", "openpyxl", "Power BI", "Power Query"]
     },
     {
-      "name": "Node.js",
-      "key": "nodejs"
+      "title": "Frontend",
+      "items": ["React", "Next.js", "Three.js / R3F", "Tailwind CSS", "Tkinter"]
     },
     {
-      "name": "Java",
-      "key": "java"
+      "title": "AI & Automation",
+      "items": ["Gemini API", "SAP GUI Scripting", "Selenium", "pywin32 / COM", "xlwings"]
     },
     {
-      "name": "React",
-      "key": "react"
-    },
-    {
-      "name": "Next.js",
-      "key": "nextjs"
-    },
-    {
-      "name": "Tailwind",
-      "key": "tailwind"
-    },
-    {
-      "name": "MySQL",
-      "key": "mysql"
-    },
-    {
-      "name": "SQLite",
-      "key": "sqlite"
-    },
-    {
-      "name": "Pandas",
-      "key": "pandas"
-    },
-    {
-      "name": "Power BI",
-      "key": "powerbi"
-    },
-    {
-      "name": "Selenium",
-      "key": "selenium"
-    },
-    {
-      "name": "SAP GUI",
-      "key": "sap"
-    },
-    {
-      "name": "REST APIs",
-      "key": "api"
-    },
-    {
-      "name": "Git",
-      "key": "git"
+      "title": "Tools & Infrastructure",
+      "items": ["Git", "GitHub Actions", "Vitest", "Biome", "PowerShell"]
     }
   ],
   "projects": [
     {
       "id": "project-1",
-      "name": "synapse",
-      "badge": "Public",
+      "name": "SYNAPSE",
+      "badge": "Active · Stage 6.4",
       "url": "https://github.com/SirGusttavo/synapse",
-      "desc_line1": "Autonomous AI workspace designed to orchestrate models,",
-      "desc_line2": "agents, tools and workflows with governed execution.",
+      "desc_line1": "Autonomous AI workspace orchestrating models, agents",
+      "desc_line2": "and tools with default-deny policy & audit trail.",
       "lang": "TypeScript",
-      "tags": [
-        "Node.js",
-        "SQLite",
-        "AI"
-      ]
+      "tags": ["Node.js", "SQLite", "MCP"]
     },
     {
       "id": "project-2",
-      "name": "the-cube",
+      "name": "The Cube",
       "badge": "Live",
       "url": "https://the-cube-portfolio.vercel.app",
-      "desc_line1": "Interactive developer portfolio built as a 3D digital",
-      "desc_line2": "workspace with project explorer, terminal & GitHub API.",
+      "desc_line1": "Interactive 3D portfolio featuring Project Explorer,",
+      "desc_line2": "live terminal, Skill Map, Recruiter Mode & demos.",
       "lang": "Next.js",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Three.js"
-      ]
+      "tags": ["React", "Three.js", "TypeScript"]
     },
     {
       "id": "project-3",
-      "name": "python_automation_process",
-      "badge": "Public",
+      "name": "FLOW",
+      "badge": "Production",
       "url": "https://github.com/SirGusttavo/python_automation_process",
-      "desc_line1": "FLOW: Python automation suite for SAP GUI scripting,",
-      "desc_line2": "Selenium extraction, spreadsheets & industrial workflows.",
+      "desc_line1": "6-module Python automation suite integrating SAP GUI,",
+      "desc_line2": "Selenium, SSRS & Excel for industrial workflows.",
       "lang": "Python",
-      "tags": [
-        "Selenium",
-        "Pandas",
-        "SAP"
-      ]
+      "tags": ["Selenium", "SAP GUI", "pandas"]
     },
     {
       "id": "project-4",
-      "name": "SirGusttavo",
-      "badge": "Public",
-      "url": "https://github.com/SirGusttavo/SirGusttavo",
-      "desc_line1": "This README. Every card is an animated SVG built out of",
-      "desc_line2": "contribution squares and auto-updated via GitHub Actions.",
+      "name": "VISCONF",
+      "badge": "5th Summit PRO+",
+      "url": "https://github.com/SirGusttavo/python_automation_process/tree/main/Visconf",
+      "desc_line1": "BOM explosion & material planning tool (~40m → ~2m,",
+      "desc_line2": "-95%). Built in collaboration with João Pedro Gama.",
       "lang": "Python",
-      "tags": [
-        "SVG",
-        "Actions",
-        "GraphQL"
-      ]
+      "tags": ["pandas", "openpyxl", "SAP GUI"]
+    }
+  ],
+  "synapse_architecture": {
+    "subtitle": "AI plans & decides → SYNAPSE governs, executes, verifies & audits",
+    "footer": "Stage 6.4 verified · 33 acyclic modules (0 cycles) · 17 SQLite migrations · 21 internal + 17 MCP tools · 192 tests",
+    "tiers": [
+      {
+        "label": "COGNITIVE · AGENTS · AUTONOMY · KNOWLEDGE",
+        "layers": [
+          { "code": "02", "name": "AI Intelligence", "detail": "AgentGateway · Routing" },
+          { "code": "03", "name": "Agent System", "detail": "ActorRegistry · Roles" },
+          { "code": "04", "name": "Workflow & Autonomy", "detail": "WorkOrderOrchestrator" },
+          { "code": "05", "name": "Knowledge & Memory", "detail": "ContextBridge · FTS5" }
+        ]
+      },
+      {
+        "label": "RUNTIME KERNEL · GOVERNED EXECUTION & INTEGRATIONS",
+        "layers": [
+          { "code": "01", "name": "Core & Runtime", "detail": "src/kernel · Contracts · Events · Session lifecycle" },
+          { "code": "06", "name": "Execution & Integrations", "detail": "ExecutionEngine · 21 ToolRegistry + 17 MCP STDIO" }
+        ]
+      },
+      {
+        "label": "SECURITY DEFAULT-DENY · TRANSACTIONAL PERSISTENCE",
+        "layers": [
+          { "code": "07", "name": "Security & Governance", "detail": "PolicyEngine · ApprovalCenter · Ed25519 · Vault" },
+          { "code": "08", "name": "Persistence", "detail": "node:sqlite WAL · 17 Migrations · Append-only Audit" }
+        ]
+      }
+    ]
+  },
+  "currently_building": [
+    {
+      "name": "SYNAPSE",
+      "status": "Active · Stage 6.4",
+      "url": "https://github.com/SirGusttavo/synapse",
+      "implemented": "33 acyclic modules, PolicyEngine, 17 MCP tools & 192 tests",
+      "planned": "main branch merge, remote HTTP MCP & provider routing"
+    },
+    {
+      "name": "The Cube",
+      "status": "Live · Evolving",
+      "url": "https://the-cube-portfolio.vercel.app",
+      "implemented": "3D 56-block cube, Explorer, CLI, Skill Map & PT/EN CVs",
+      "planned": "UX refinements, expanded demos & upcoming case studies"
     }
   ],
   "socials": [
@@ -187,49 +176,36 @@
       "id": "social-email",
       "label": "Email",
       "icon": "email",
-      "url": "mailto:gustavo28.morais@gmail.com"
+      "url": "mailto:gmorais.net@outlook.com?subject=Oportunidade%20Profissional"
     }
   ],
   "footer": {
     "command": "git push origin main",
-    "status": "Writing objects: 100% (42/42), done.",
-    "motto": "BUILD · DEBUG · UNDERSTAND · IMPROVE"
+    "status": "SirGusttavo · Software Development, Automation & AI Systems",
+    "motto": "EXPLORE · DISCOVER · BUILD"
   },
   "fallback_metrics": {
     "stats": {
-      "commits": 420,
-      "prs": 28,
-      "issues": 19,
-      "stars": 14,
-      "repos": 18
+      "commits": 66,
+      "contributions": 69,
+      "active_days": 12,
+      "repos": 5,
+      "languages_count": 4,
+      "prs": 0,
+      "issues": 0,
+      "stars": 0
     },
     "languages": [
-      {
-        "name": "Python",
-        "pct": 44
-      },
-      {
-        "name": "TypeScript",
-        "pct": 26
-      },
-      {
-        "name": "JavaScript",
-        "pct": 14
-      },
-      {
-        "name": "Java",
-        "pct": 9
-      },
-      {
-        "name": "SQL",
-        "pct": 7
-      }
+      { "name": "TypeScript", "pct": 62 },
+      { "name": "Python", "pct": 36 },
+      { "name": "JavaScript", "pct": 1 },
+      { "name": "CSS", "pct": 1 }
     ],
     "streak": {
-      "total": 420,
-      "current": 12,
-      "longest": 34,
-      "date_range": "Last 12 months"
+      "total": 69,
+      "current": 1,
+      "longest": 1,
+      "date_range": "2025-12 → 2026-12"
     }
   }
 }

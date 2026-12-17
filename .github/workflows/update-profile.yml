@@ -5,12 +5,18 @@ on:
     - cron: "0 0 * * *" # Runs daily at 00:00 UTC
   workflow_dispatch:    # Manual trigger from the Actions tab
   push:
+    branches:
+      - main
     paths:
       - "scripts/**"
       - "assets/source/**"
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-svg-update
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -24,15 +30,34 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Pillow (for avatar mosaic)
-        run: pip install pillow
+      - name: Install Pillow if avatar image exists
+        run: |
+          if [ -f "assets/source/avatar.jpg" ] || [ -f "assets/source/avatar.png" ]; then
+            pip install --no-cache-dir pillow
+          else
+            echo "No custom avatar photo found; skipping Pillow installation."
+          fi
 
-      - name: Generate dark & light animated SVGs
+      - name: Generate and validate dark & light SVGs
         env:
           # Tip: create a Personal Access Token (read:user, repo) saved as PROFILE_TOKEN
           # to include private contributions. Falls back to default GITHUB_TOKEN.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_profile.py
+        run: python scripts/generate_profile.py --preserve-live-on-error
+
+      - name: Verify generated SVG integrity
+        run: |
+          python - << 'EOF'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          for theme in ("dark", "light"):
+              svgs = sorted((Path("assets") / theme).glob("*.svg"))
+              assert len(svgs) >= 18, f"Expected >= 18 SVGs in assets/{theme}, found {len(svgs)}"
+              for p in svgs:
+                  ET.parse(p)
+          print("All dark & light SVGs passed XML integrity validation.")
+          EOF
 
       - name: Commit updated SVGs
         run: |

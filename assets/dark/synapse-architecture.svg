@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" fill="none" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="299" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <rect x="22" y="18" width="9" height="9" rx="2" fill="#FF7900"/>
+  <text x="39" y="27" fill="#E6EDF3" font-size="13.5" font-weight="700">synapse · architecture</text>
+  <text x="818" y="27" fill="#FF7900" font-size="10.5" font-weight="600" text-anchor="end">AI plans &amp; decides → SYNAPSE governs, executes, verifies &amp; audits</text>
+  <line x1="22" y1="42" x2="818" y2="42" stroke="#21262D" stroke-width="1"/>
+  <text x="22" y="60" fill="#7D8590" font-size="9.2" font-weight="700" letter-spacing="0.9">COGNITIVE · AGENTS · AUTONOMY · KNOWLEDGE</text>
+  <rect x="22.0" y="68" width="191.5" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="32.0" y="85" fill="#FF7900" font-size="9.8" font-weight="700">02</text>
+  <text x="51.0" y="85" fill="#E6EDF3" font-size="10.8" font-weight="700">AI Intelligence</text>
+  <text x="32.0" y="102" fill="#9BA3AE" font-size="9.4">AgentGateway · Routing</text>
+  <rect x="223.5" y="68" width="191.5" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="233.5" y="85" fill="#FF7900" font-size="9.8" font-weight="700">03</text>
+  <text x="252.5" y="85" fill="#E6EDF3" font-size="10.8" font-weight="700">Agent System</text>
+  <text x="233.5" y="102" fill="#9BA3AE" font-size="9.4">ActorRegistry · Roles</text>
+  <rect x="425.0" y="68" width="191.5" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="435.0" y="85" fill="#FF7900" font-size="9.8" font-weight="700">04</text>
+  <text x="454.0" y="85" fill="#E6EDF3" font-size="10.8" font-weight="700">Workflow &amp; Autonomy</text>
+  <text x="435.0" y="102" fill="#9BA3AE" font-size="9.4">WorkOrderOrchestrator</text>
+  <rect x="626.5" y="68" width="191.5" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="636.5" y="85" fill="#FF7900" font-size="9.8" font-weight="700">05</text>
+  <text x="655.5" y="85" fill="#E6EDF3" font-size="10.8" font-weight="700">Knowledge &amp; Memory</text>
+  <text x="636.5" y="102" fill="#9BA3AE" font-size="9.4">ContextBridge · FTS5</text>
+  <text x="420.0" y="125" fill="#FF7900" font-size="10" text-anchor="middle">↓</text>
+  <text x="22" y="133" fill="#7D8590" font-size="9.2" font-weight="700" letter-spacing="0.9">RUNTIME KERNEL · GOVERNED EXECUTION &amp; INTEGRATIONS</text>
+  <rect x="22.0" y="141" width="393.0" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="32.0" y="158" fill="#FF7900" font-size="9.8" font-weight="700">01</text>
+  <text x="51.0" y="158" fill="#E6EDF3" font-size="10.8" font-weight="700">Core &amp; Runtime</text>
+  <text x="32.0" y="175" fill="#9BA3AE" font-size="9.4">src/kernel · Contracts · Events · Session lifecycle</text>
+  <rect x="425.0" y="141" width="393.0" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="435.0" y="158" fill="#FF7900" font-size="9.8" font-weight="700">06</text>
+  <text x="454.0" y="158" fill="#E6EDF3" font-size="10.8" font-weight="700">Execution &amp; Integrations</text>
+  <text x="435.0" y="175" fill="#9BA3AE" font-size="9.4">ExecutionEngine · 21 ToolRegistry + 17 MCP STDIO</text>
+  <text x="420.0" y="198" fill="#FF7900" font-size="10" text-anchor="middle">↓</text>
+  <text x="22" y="206" fill="#7D8590" font-size="9.2" font-weight="700" letter-spacing="0.9">SECURITY DEFAULT-DENY · TRANSACTIONAL PERSISTENCE</text>
+  <rect x="22.0" y="214" width="393.0" height="44" rx="6" fill="#2B1908" stroke="#FF7900" stroke-opacity="0.6"/>
+  <text x="32.0" y="231" fill="#FF7900" font-size="9.8" font-weight="700">07</text>
+  <text x="51.0" y="231" fill="#E6EDF3" font-size="10.8" font-weight="700">Security &amp; Governance</text>
+  <text x="32.0" y="248" fill="#9BA3AE" font-size="9.4">PolicyEngine · ApprovalCenter · Ed25519 · Vault</text>
+  <rect x="425.0" y="214" width="393.0" height="44" rx="6" fill="#12171F" stroke="#30363D" stroke-opacity="1"/>
+  <text x="435.0" y="231" fill="#FF7900" font-size="9.8" font-weight="700">08</text>
+  <text x="454.0" y="231" fill="#E6EDF3" font-size="10.8" font-weight="700">Persistence</text>
+  <text x="435.0" y="248" fill="#9BA3AE" font-size="9.4">node:sqlite WAL · 17 Migrations · Append-only Audit</text>
+  <line x1="22" y1="268" x2="818" y2="268" stroke="#21262D" stroke-width="1"/>
+  <text x="420.0" y="287" fill="#9BA3AE" font-size="10" text-anchor="middle">Stage 6.4 verified · 33 acyclic modules (0 cycles) · 17 SQLite migrations · 21 internal + 17 MCP tools · 192 tests</text>
+</svg>
