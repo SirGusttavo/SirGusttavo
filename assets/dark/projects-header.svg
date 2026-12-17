@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44" fill="none" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="43" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <rect x="22" y="17.5" width="9" height="9" rx="2" fill="#FF7900"/>
+  <text x="39" y="26.5" fill="#E6EDF3" font-size="13.5" font-weight="700">projects</text>
+  <text x="116" y="26.5" fill="#6E7681" font-size="11.5">gh repo list --pinned</text>
+</svg>

@@ -1,0 +1,235 @@
+{
+  "username": "SirGusttavo",
+  "display_name": "GUSTAVO",
+  "tagline": "Building systems, not just scripts. Back-end · Automation · AI",
+  "subline": "UNDERSTAND · BUILD · INTEGRATE · IMPROVE",
+  "avatar_path": "assets/source/avatar.jpg",
+  "accent": {
+    "dark": "#FF7900",
+    "light": "#E86B00"
+  },
+  "about": [
+    {
+      "hash": "7a3f9c1",
+      "ref": "(HEAD -> main)",
+      "message": "Building SYNAPSE — autonomous AI workspace & multi-agent orchestration",
+      "date": "Now"
+    },
+    {
+      "hash": "5e1b4d8",
+      "ref": "",
+      "message": "Expanding in Back-end, TypeScript, Node.js, SQL, APIs & AI systems",
+      "date": "2026"
+    },
+    {
+      "hash": "3c9e2a4",
+      "ref": "",
+      "message": "Shipped The Cube — interactive 3D developer portfolio with Next.js",
+      "date": "2026"
+    },
+    {
+      "hash": "2f8d0b6",
+      "ref": "",
+      "message": "Built FLOW — Python suite for SAP GUI, Selenium & data workflows",
+      "date": "2026"
+    },
+    {
+      "hash": "1a4c7e2",
+      "ref": "",
+      "message": "Init: Industrial process automation, Python & system integration",
+      "date": "Origin"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "key": "python"
+    },
+    {
+      "name": "TypeScript",
+      "key": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "key": "javascript"
+    },
+    {
+      "name": "Node.js",
+      "key": "nodejs"
+    },
+    {
+      "name": "Java",
+      "key": "java"
+    },
+    {
+      "name": "React",
+      "key": "react"
+    },
+    {
+      "name": "Next.js",
+      "key": "nextjs"
+    },
+    {
+      "name": "Tailwind",
+      "key": "tailwind"
+    },
+    {
+      "name": "MySQL",
+      "key": "mysql"
+    },
+    {
+      "name": "SQLite",
+      "key": "sqlite"
+    },
+    {
+      "name": "Pandas",
+      "key": "pandas"
+    },
+    {
+      "name": "Power BI",
+      "key": "powerbi"
+    },
+    {
+      "name": "Selenium",
+      "key": "selenium"
+    },
+    {
+      "name": "SAP GUI",
+      "key": "sap"
+    },
+    {
+      "name": "REST APIs",
+      "key": "api"
+    },
+    {
+      "name": "Git",
+      "key": "git"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "synapse",
+      "badge": "Public",
+      "url": "https://github.com/SirGusttavo/synapse",
+      "desc_line1": "Autonomous AI workspace designed to orchestrate models,",
+      "desc_line2": "agents, tools and workflows with governed execution.",
+      "lang": "TypeScript",
+      "tags": [
+        "Node.js",
+        "SQLite",
+        "AI"
+      ]
+    },
+    {
+      "id": "project-2",
+      "name": "the-cube",
+      "badge": "Live",
+      "url": "https://the-cube-portfolio.vercel.app",
+      "desc_line1": "Interactive developer portfolio built as a 3D digital",
+      "desc_line2": "workspace with project explorer, terminal & GitHub API.",
+      "lang": "Next.js",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Three.js"
+      ]
+    },
+    {
+      "id": "project-3",
+      "name": "python_automation_process",
+      "badge": "Public",
+      "url": "https://github.com/SirGusttavo/python_automation_process",
+      "desc_line1": "FLOW: Python automation suite for SAP GUI scripting,",
+      "desc_line2": "Selenium extraction, spreadsheets & industrial workflows.",
+      "lang": "Python",
+      "tags": [
+        "Selenium",
+        "Pandas",
+        "SAP"
+      ]
+    },
+    {
+      "id": "project-4",
+      "name": "SirGusttavo",
+      "badge": "Public",
+      "url": "https://github.com/SirGusttavo/SirGusttavo",
+      "desc_line1": "This README. Every card is an animated SVG built out of",
+      "desc_line2": "contribution squares and auto-updated via GitHub Actions.",
+      "lang": "Python",
+      "tags": [
+        "SVG",
+        "Actions",
+        "GraphQL"
+      ]
+    }
+  ],
+  "socials": [
+    {
+      "id": "social-portfolio",
+      "label": "Portfolio",
+      "icon": "cube",
+      "url": "https://the-cube-portfolio.vercel.app"
+    },
+    {
+      "id": "social-github",
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/SirGusttavo"
+    },
+    {
+      "id": "social-linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/gustavo-morais-372620321"
+    },
+    {
+      "id": "social-email",
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:gustavo28.morais@gmail.com"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "status": "Writing objects: 100% (42/42), done.",
+    "motto": "BUILD · DEBUG · UNDERSTAND · IMPROVE"
+  },
+  "fallback_metrics": {
+    "stats": {
+      "commits": 420,
+      "prs": 28,
+      "issues": 19,
+      "stars": 14,
+      "repos": 18
+    },
+    "languages": [
+      {
+        "name": "Python",
+        "pct": 44
+      },
+      {
+        "name": "TypeScript",
+        "pct": 26
+      },
+      {
+        "name": "JavaScript",
+        "pct": 14
+      },
+      {
+        "name": "Java",
+        "pct": 9
+      },
+      {
+        "name": "SQL",
+        "pct": 7
+      }
+    ],
+    "streak": {
+      "total": 420,
+      "current": 12,
+      "longest": 34,
+      "date_range": "Last 12 months"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="74" viewBox="0 0 840 74" fill="none" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+    @keyframes pushFill {
+      0% { opacity: 0.14; }
+      18%, 76% { opacity: 1; }
+      92%, 100% { opacity: 0.14; }
+    }
+    .push-sq { animation: pushFill 5.5s ease-in-out infinite; }
+    
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="73" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <rect x="22" y="17" width="9" height="9" rx="2" fill="#FF7900"/>
+  <text x="39" y="26" fill="#E6EDF3" font-size="12.5" font-weight="700">git push origin main</text>
+  <rect class="push-sq" x="240" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.00s"/>
+  <rect class="push-sq" x="251" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.12s"/>
+  <rect class="push-sq" x="262" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.24s"/>
+  <rect class="push-sq" x="273" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.36s"/>
+  <rect class="push-sq" x="284" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.48s"/>
+  <rect class="push-sq" x="295" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.60s"/>
+  <rect class="push-sq" x="306" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.72s"/>
+  <rect class="push-sq" x="317" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.84s"/>
+  <rect class="push-sq" x="328" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:0.96s"/>
+  <rect class="push-sq" x="339" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.08s"/>
+  <rect class="push-sq" x="350" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.20s"/>
+  <rect class="push-sq" x="361" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.32s"/>
+  <rect class="push-sq" x="372" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.44s"/>
+  <rect class="push-sq" x="383" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.56s"/>
+  <rect class="push-sq" x="394" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.68s"/>
+  <rect class="push-sq" x="405" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.80s"/>
+  <rect class="push-sq" x="416" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:1.92s"/>
+  <rect class="push-sq" x="427" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.04s"/>
+  <rect class="push-sq" x="438" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.16s"/>
+  <rect class="push-sq" x="449" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.28s"/>
+  <rect class="push-sq" x="460" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.40s"/>
+  <rect class="push-sq" x="471" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.52s"/>
+  <rect class="push-sq" x="482" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.64s"/>
+  <rect class="push-sq" x="493" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.76s"/>
+  <rect class="push-sq" x="504" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:2.88s"/>
+  <rect class="push-sq" x="515" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:3.00s"/>
+  <rect class="push-sq" x="526" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:3.12s"/>
+  <rect class="push-sq" x="537" y="18" width="7.5" height="7.5" rx="1.5" fill="#FF7900" style="animation-delay:3.24s"/>
+  <text x="22" y="54" fill="#8B949E" font-size="11">Writing objects: 100% (42/42), done.</text>
+  <text x="818" y="54" fill="#FF7900" font-size="11" font-weight="600" text-anchor="end">BUILD · DEBUG · UNDERSTAND · IMPROVE</text>
+</svg>

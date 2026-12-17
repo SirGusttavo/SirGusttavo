@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="48" viewBox="0 0 201 48" fill="none" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+  </style>
+  <rect x="0.5" y="0.5" width="200" height="47" rx="9" fill="#0D1117" stroke="#21262D"/>
+  <rect x="26" y="16" width="16" height="16" rx="3" fill="none" stroke="#FF7900" stroke-width="1.6"/>  <circle cx="30" cy="20.5" r="1.1" fill="#FF7900"/>  <line x1="30" y1="23" x2="30" y2="28.5" stroke="#FF7900" stroke-width="1.6" stroke-linecap="round"/>  <path d="M33.5 28.5 V23 M33.5 24.8 C33.5 23 38 23 38 25.2 V28.5" fill="none" stroke="#FF7900" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="54" y="28" fill="#E6EDF3" font-size="12.5" font-weight="600">LinkedIn</text>
+  <text x="183" y="28" fill="#6E7681" font-size="12" text-anchor="end">↗</text>
+</svg>

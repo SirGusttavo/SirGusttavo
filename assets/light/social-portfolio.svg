@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="48" viewBox="0 0 201 48" fill="none" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+  </style>
+  <rect x="0.5" y="0.5" width="200" height="47" rx="9" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <polygon points="34,15 42,19.5 42,28.5 34,33 26,28.5 26,19.5" fill="none" stroke="#E86B00" stroke-width="1.6"/>  <polyline points="26,19.5 34,24 42,19.5" fill="none" stroke="#E86B00" stroke-width="1.4"/>  <line x1="34" y1="24" x2="34" y2="33" stroke="#E86B00" stroke-width="1.4"/>
+  <text x="54" y="28" fill="#1F2328" font-size="12.5" font-weight="600">Portfolio</text>
+  <text x="183" y="28" fill="#6E7781" font-size="12" text-anchor="end">↗</text>
+</svg>
