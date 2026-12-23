@@ -1,47 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156">
   <style>
-    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
-    @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    .flow { stroke-dasharray: 5 5; animation: flowDash 2.6s linear infinite; }
-    .n1 { animation: nodePulse 3.6s ease-in-out infinite 0.0s; }
-    .n2 { animation: nodePulse 3.6s ease-in-out infinite 0.9s; }
-    .n3 { animation: nodePulse 3.6s ease-in-out infinite 1.8s; }
-    .n4 { animation: nodePulse 3.6s ease-in-out infinite 2.7s; }
+    @keyframes flowDash { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    @keyframes nodeAct  { 0%, 100% { opacity: 0.48; } 40% { opacity: 1; } 80% { opacity: 0.48; } }
+    @keyframes spinG    { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes fltCube  { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .flow   { stroke-dasharray: 6 5; animation: flowDash 2.2s linear infinite; }
+    .spin-g { transform-box: fill-box; transform-origin: center; animation: spinG 7s linear infinite; }
+    .flt-c  { animation: fltCube 3.2s ease-in-out infinite; }
+    .n1 { animation: nodeAct 4.0s ease-in-out infinite 0.0s; }
+    .n2 { animation: nodeAct 4.0s ease-in-out infinite 0.8s; }
+    .n3 { animation: nodeAct 4.0s ease-in-out infinite 1.6s; }
+    .n4 { animation: nodeAct 4.0s ease-in-out infinite 2.4s; }
+    .n5 { animation: nodeAct 4.0s ease-in-out infinite 3.2s; }
     
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
     }
 
   </style>
-  <defs><pattern id="gVis_dark" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#191F27" stroke-width="0.6"/></pattern></defs>
-  <rect width="420" height="132" rx="8" fill="#0E1217" stroke="#2D333B"/>
-  <rect width="420" height="132" rx="8" fill="url(#gVis_dark)"/>
-  <text x="14" y="21" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2">BP-03 // VISCONF · BOM &amp; MATERIAL ENGINE</text>
-  <line x1="14" y1="28" x2="406" y2="28" stroke="#222832"/>
-  <line x1="94" y1="74" x2="126" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
-  <line x1="216" y1="74" x2="246" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
-  <line x1="322" y1="74" x2="342" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
-  <rect x="14" y="46" width="80" height="56" rx="5" fill="#151A22" stroke="#30363D"/>
-  <circle cx="24" cy="57" r="2.8" fill="#FF7900" class="n1"/>
-  <text x="32" y="60" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">DATA</text>
-  <text x="20" y="75" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">SAP BOM</text>
-  <text x="20" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Inventory</text>
-  <text x="20" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Prod Plan</text>
-  <rect x="126" y="44" width="90" height="60" rx="5" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.8"/>
-  <circle cx="136" cy="56" r="2.8" fill="#FF7900" class="n2"/>
-  <text x="144" y="59" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">EXPLOSION</text>
-  <text x="132" y="74" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Cross-Check</text>
-  <text x="132" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Material Calc</text>
-  <text x="132" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Pallet Needs</text>
-  <rect x="246" y="48" width="76" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
-  <circle cx="256" cy="59" r="2.8" fill="#FF7900" class="n3"/>
-  <text x="264" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">REPORT</text>
-  <text x="252" y="77" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">xlwings</text>
-  <text x="252" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Reserves</text>
-  <rect x="342" y="48" width="64" height="52" rx="5" fill="#151A22" stroke="#FF7900" stroke-opacity="0.65"/>
-  <circle cx="352" cy="59" r="2.8" fill="#FF7900" class="n4"/>
-  <text x="360" y="62" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">-95%</text>
-  <text x="348" y="77" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">~40m→2m</text>
-  <text x="348" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.0">5th PRO+</text>
-  <text x="14" y="121" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">5TH PLACE SUMMIT PRO+ · BUILT IN COLLABORATION WITH JOAO PEDRO GAMA</text>
+  <defs><pattern id="pVis_dark" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#181E27" stroke-width="0.65"/></pattern></defs>
+  <rect width="840" height="156" rx="9" fill="#0D1117" stroke="#2D333B" stroke-width="1.2"/>
+  <rect width="840" height="156" rx="9" fill="url(#pVis_dark)"/>
+  <text x="20" y="25" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">DWG-02B // VISCONF — BOM EXPLOSION &amp; MATERIAL PLANNING ENGINE</text>
+  <text x="820" y="25" text-anchor="end" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">~40m → ~2m (~95% REDUCTION)</text>
+  <line x1="20" y1="35" x2="820" y2="35" stroke="#21262D"/>
+  <line x1="160" y1="82" x2="190" y2="82" stroke="#FF7900" stroke-width="1.8" class="flow"/><line x1="324" y1="82" x2="354" y2="82" stroke="#FF7900" stroke-width="1.8" class="flow"/><line x1="500" y1="82" x2="530" y2="82" stroke="#FF7900" stroke-width="1.8" class="flow"/><line x1="668" y1="82" x2="696" y2="82" stroke="#FF7900" stroke-width="1.8" class="flow"/>
+  <g transform="translate(20,48)">
+    <rect width="140" height="70" rx="6" fill="#141921" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#FF7900" class="n1"/>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">SAP+SHEETS</text>
+    
+    <text x="14" y="42" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Stock &amp; Plan</text>
+    <text x="14" y="58" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">SAP Scripting</text>
+  </g>
+  <g transform="translate(190,48)">
+    <rect width="134" height="70" rx="6" fill="#1D1610" stroke="#FF7900" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#FF7900" class="n2"/>
+    <text x="24" y="22" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">BOM ENGINE</text>
+    <g transform="translate(116, 18)"><g class="spin-g"><path d="M 6.00,0.00 L 5.91,1.03 L 8.20,2.24 L 7.38,4.21 L 4.91,3.45 L 4.24,4.24 L 3.45,4.91 L 4.21,7.38 L 2.24,8.20 L 1.03,5.91 L 0.00,6.00 L -1.03,5.91 L -2.24,8.20 L -4.21,7.38 L -3.45,4.91 L -4.24,4.24 L -4.91,3.45 L -7.38,4.21 L -8.20,2.24 L -5.91,1.03 L -6.00,0.00 L -5.91,-1.03 L -8.20,-2.24 L -7.38,-4.21 L -4.91,-3.45 L -4.24,-4.24 L -3.45,-4.91 L -4.21,-7.38 L -2.24,-8.20 L -1.03,-5.91 L -0.00,-6.00 L 1.03,-5.91 L 2.24,-8.20 L 4.21,-7.38 L 3.45,-4.91 L 4.24,-4.24 L 4.91,-3.45 L 7.38,-4.21 L 8.20,-2.24 L 5.91,-1.03 Z" fill="none" stroke="#FF7900" stroke-width="1.1"/><circle r="2.2" fill="#FF7900"/></g></g>
+    <text x="14" y="42" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Explosion</text>
+    <text x="14" y="58" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Product tree</text>
+  </g>
+  <g transform="translate(354,48)">
+    <rect width="146" height="70" rx="6" fill="#141921" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#FF7900" class="n3"/>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">NEEDS CALC</text>
+    
+    <text x="14" y="42" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Requirements</text>
+    <text x="14" y="58" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Cross-check</text>
+  </g>
+  <g transform="translate(530,48)">
+    <rect width="138" height="70" rx="6" fill="#141921" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#FF7900" class="n4"/>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">MATERIALS</text>
+    
+    <text x="14" y="42" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Inputs &amp;</text>
+    <text x="14" y="58" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Pallet calc</text>
+  </g>
+  <g transform="translate(696,48)">
+    <rect width="124" height="70" rx="6" fill="#141921" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#FF7900" class="n5"/>
+    <text x="24" y="22" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">REPORT</text>
+    
+    <text x="14" y="42" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Excel output</text>
+    <text x="14" y="58" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Reserves</text>
+  </g>
+  <text x="20" y="142" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">PYTHON · SAP GUI SCRIPTING · OPENPYXL · XLWINGS · TKINTER — BUILT IN COLLABORATION WITH PRODUCTION CONTROL</text>
 </svg>

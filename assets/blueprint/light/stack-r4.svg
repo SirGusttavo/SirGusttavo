@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392">
+  <style>
+    @keyframes busFlow { from { stroke-dashoffset: 60; } to { stroke-dashoffset: 0; } }
+    @keyframes pktShot { from { stroke-dashoffset: 160; } to { stroke-dashoffset: 0; } }
+    @keyframes domSeq  { 0%, 100% { opacity: 0.35; } 25% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes spinG   { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes bWave   { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
+    .bus { stroke-dasharray: 6 6; animation: busFlow 2.4s linear infinite; }
+    .pkt { stroke-dasharray: 14 146; animation: pktShot 2.0s linear infinite; }
+    .spin-g { transform-box: fill-box; transform-origin: center; animation: spinG 8s linear infinite; }
+    .b1 { transform-box: fill-box; transform-origin: bottom; animation: bWave 1.8s ease-in-out infinite 0.0s; }
+    .b2 { transform-box: fill-box; transform-origin: bottom; animation: bWave 1.8s ease-in-out infinite 0.4s; }
+    .b3 { transform-box: fill-box; transform-origin: bottom; animation: bWave 1.8s ease-in-out infinite 0.8s; }
+    .d1 { animation: domSeq 9s ease-in-out infinite 0.0s; }
+    .d2 { animation: domSeq 9s ease-in-out infinite 1.5s; }
+    .d3 { animation: domSeq 9s ease-in-out infinite 3.0s; }
+    .d4 { animation: domSeq 9s ease-in-out infinite 4.5s; }
+    .d5 { animation: domSeq 9s ease-in-out infinite 6.0s; }
+    .d6 { animation: domSeq 9s ease-in-out infinite 7.5s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs>
+    <pattern id="stGridR4_light" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ECEFF3" stroke-width="0.65"/></pattern>
+  </defs>
+  <rect width="900" height="392" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect width="900" height="392" rx="10" fill="url(#stGridR4_light)"/>
+  <text x="26" y="30" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">DWG-01 // ARCHITECTURE STACK — 6 CONNECTED DOMAINS</text>
+  <text x="874" y="30" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">CENTRAL DATA BUS · LIVE TELEMETRY</text>
+  <line x1="26" y1="42" x2="874" y2="42" stroke="#E1E4E8"/>
+
+  <!-- Central Vertical System Integration Bus + Bright Streaming Data Packet -->
+  <line x1="450" y1="68" x2="450" y2="352" stroke="#D0D7DE" stroke-width="2.4"/>
+  <line x1="450" y1="68" x2="450" y2="352" stroke="#E86B00" stroke-width="1.6" class="bus"/>
+  <line x1="450" y1="68" x2="450" y2="352" stroke="#FF8F2B" stroke-width="3.2" stroke-linecap="round" class="pkt"/>
+  <!-- Horizontal Branches -->
+  <line x1="414" y1="106" x2="486" y2="106" stroke="#E86B00" stroke-width="1.5" class="bus"/>
+  <line x1="414" y1="214" x2="486" y2="214" stroke="#E86B00" stroke-width="1.5" class="bus"/>
+  <line x1="414" y1="322" x2="486" y2="322" stroke="#E86B00" stroke-width="1.5" class="bus"/>
+  <!-- Junction Nodes -->
+  <circle cx="450" cy="106" r="5" fill="#E86B00" class="d1"/>
+  <circle cx="450" cy="214" r="5" fill="#E86B00" class="d3"/>
+  <circle cx="450" cy="322" r="5" fill="#E86B00" class="d5"/>
+
+  <g transform="translate(26,60)">
+    <rect width="388" height="92" rx="7" fill="#FFF5EB" stroke="#E86B00" stroke-opacity="0.78" stroke-width="1.2"/>
+    <rect width="3.5" height="92" rx="1.5" fill="#E86B00" class="d1"/>
+    <text x="18" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 // LANGUAGES</text>
+    
+    <line x1="18" y1="34" x2="370" y2="34" stroke="#E1E4E8"/>
+    <text x="18" y="57" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">Python · TypeScript · SQL</text>
+    <text x="18" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Core programming &amp; query languages</text>
+  </g>
+  <g transform="translate(486,60)">
+    <rect width="388" height="92" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-opacity="1" stroke-width="1.2"/>
+    <rect width="3.5" height="92" rx="1.5" fill="#E86B00" class="d2"/>
+    <text x="18" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 // BACKEND &amp; RUNTIME</text>
+    
+    <line x1="18" y1="34" x2="370" y2="34" stroke="#E1E4E8"/>
+    <text x="18" y="57" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">Node.js · Next.js API · REST</text>
+    <text x="18" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Zod validation · Pino structured logs</text>
+  </g>
+  <g transform="translate(26,168)">
+    <rect width="388" height="92" rx="7" fill="#FFF5EB" stroke="#E86B00" stroke-opacity="0.78" stroke-width="1.2"/>
+    <rect width="3.5" height="92" rx="1.5" fill="#E86B00" class="d3"/>
+    <text x="18" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 // AI &amp; AGENTS</text>
+    <g transform="translate(344, 14)" fill="#E86B00"><rect x="0" y="3" width="2.5" height="10" rx="1" class="b1"/><rect x="5" y="1" width="2.5" height="12" rx="1" class="b2"/><rect x="10" y="4" width="2.5" height="9" rx="1" class="b3"/><rect x="15" y="2" width="2.5" height="11" rx="1" class="b1"/></g>
+    <line x1="18" y1="34" x2="370" y2="34" stroke="#E1E4E8"/>
+    <text x="18" y="57" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">Antigravity · Codex · Claude</text>
+    <text x="18" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">MCP (STDIO) · Agent orchestration</text>
+  </g>
+  <g transform="translate(486,168)">
+    <rect width="388" height="92" rx="7" fill="#FFF5EB" stroke="#E86B00" stroke-opacity="0.78" stroke-width="1.2"/>
+    <rect width="3.5" height="92" rx="1.5" fill="#E86B00" class="d4"/>
+    <text x="18" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 // AUTOMATION &amp; INTEGRATION</text>
+    <g transform="translate(362, 20)"><g class="spin-g"><path d="M 6.50,0.00 L 6.40,1.12 L 8.68,2.37 L 7.82,4.46 L 5.32,3.74 L 4.60,4.60 L 3.74,5.32 L 4.46,7.82 L 2.37,8.68 L 1.12,6.40 L 0.00,6.50 L -1.12,6.40 L -2.37,8.68 L -4.46,7.82 L -3.74,5.32 L -4.60,4.60 L -5.32,3.74 L -7.82,4.46 L -8.68,2.37 L -6.40,1.12 L -6.50,0.00 L -6.40,-1.12 L -8.68,-2.37 L -7.82,-4.46 L -5.32,-3.74 L -4.60,-4.60 L -3.74,-5.32 L -4.46,-7.82 L -2.37,-8.68 L -1.12,-6.40 L -0.00,-6.50 L 1.12,-6.40 L 2.37,-8.68 L 4.46,-7.82 L 3.74,-5.32 L 4.60,-4.60 L 5.32,-3.74 L 7.82,-4.46 L 8.68,-2.37 L 6.40,-1.12 Z" fill="none" stroke="#E86B00" stroke-width="1.2"/><circle r="2.5" fill="#E86B00"/></g></g>
+    <line x1="18" y1="34" x2="370" y2="34" stroke="#E1E4E8"/>
+    <text x="18" y="57" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">SAP GUI Scripting · Selenium</text>
+    <text x="18" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">pywin32 / COM · xlwings · Multi-session</text>
+  </g>
+  <g transform="translate(26,276)">
+    <rect width="388" height="92" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-opacity="1" stroke-width="1.2"/>
+    <rect width="3.5" height="92" rx="1.5" fill="#E86B00" class="d5"/>
+    <text x="18" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">05 // DATA &amp; STORAGE</text>
+    <g transform="translate(344, 14)" fill="#E86B00"><rect x="0" y="3" width="2.5" height="10" rx="1" class="b1"/><rect x="5" y="1" width="2.5" height="12" rx="1" class="b2"/><rect x="10" y="4" width="2.5" height="9" rx="1" class="b3"/><rect x="15" y="2" width="2.5" height="11" rx="1" class="b1"/></g>
+    <line x1="18" y1="34" x2="370" y2="34" stroke="#E1E4E8"/>
+    <text x="18" y="57" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">SQLite (WAL) · MySQL · pandas</text>
+    <text x="18" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">openpyxl · ETL &amp; append-only audit logs</text>
+  </g>
+  <g transform="translate(486,276)">
+    <rect width="388" height="92" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-opacity="1" stroke-width="1.2"/>
+    <rect width="3.5" height="92" rx="1.5" fill="#E86B00" class="d6"/>
+    <text x="18" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">06 // INTERFACE &amp; APPLICATIONS</text>
+    
+    <line x1="18" y1="34" x2="370" y2="34" stroke="#E1E4E8"/>
+    <text x="18" y="57" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">React · Next.js · Three.js / R3F</text>
+    <text x="18" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Tailwind CSS · Tkinter · GitHub Actions</text>
+  </g>
+</svg>

@@ -1,46 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156">
   <style>
-    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
-    @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    .flow { stroke-dasharray: 5 5; animation: flowDash 2.6s linear infinite; }
-    .n1 { animation: nodePulse 3.6s ease-in-out infinite 0.0s; }
-    .n2 { animation: nodePulse 3.6s ease-in-out infinite 0.9s; }
-    .n3 { animation: nodePulse 3.6s ease-in-out infinite 1.8s; }
-    .n4 { animation: nodePulse 3.6s ease-in-out infinite 2.7s; }
+    @keyframes flowDash { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    @keyframes nodeAct  { 0%, 100% { opacity: 0.48; } 40% { opacity: 1; } 80% { opacity: 0.48; } }
+    @keyframes spinG    { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes fltCube  { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .flow   { stroke-dasharray: 6 5; animation: flowDash 2.2s linear infinite; }
+    .spin-g { transform-box: fill-box; transform-origin: center; animation: spinG 7s linear infinite; }
+    .flt-c  { animation: fltCube 3.2s ease-in-out infinite; }
+    .n1 { animation: nodeAct 4.0s ease-in-out infinite 0.0s; }
+    .n2 { animation: nodeAct 4.0s ease-in-out infinite 0.8s; }
+    .n3 { animation: nodeAct 4.0s ease-in-out infinite 1.6s; }
+    .n4 { animation: nodeAct 4.0s ease-in-out infinite 2.4s; }
+    .n5 { animation: nodeAct 4.0s ease-in-out infinite 3.2s; }
     
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
     }
 
   </style>
-  <defs><pattern id="gSyn_light" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#EAECEF" stroke-width="0.6"/></pattern></defs>
-  <rect width="420" height="132" rx="8" fill="#FFFFFF" stroke="#D0D7DE"/>
-  <rect width="420" height="132" rx="8" fill="url(#gSyn_light)"/>
-  <text x="14" y="21" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2">BP-01 // SYNAPSE · AI EXECUTION RUNTIME</text>
-  <line x1="14" y1="28" x2="406" y2="28" stroke="#E1E4E8"/>
-  <line x1="88" y1="74" x2="122" y2="74" stroke="#E86B00" stroke-width="1.4" class="flow"/>
-  <line x1="206" y1="74" x2="238" y2="74" stroke="#E86B00" stroke-width="1.4" class="flow"/>
-  <line x1="318" y1="74" x2="342" y2="74" stroke="#E86B00" stroke-width="1.4" class="flow"/>
-  <rect x="14" y="48" width="74" height="52" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
-  <circle cx="24" cy="59" r="2.8" fill="#E86B00" class="n1"/>
-  <text x="32" y="62" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">AGENTS</text>
-  <text x="20" y="77" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Gateway</text>
-  <text x="20" y="90" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Planner</text>
-  <rect x="122" y="44" width="84" height="60" rx="5" fill="#FFF5EB" stroke="#E86B00" stroke-opacity="0.8"/>
-  <circle cx="132" cy="56" r="2.8" fill="#E86B00" class="n2"/>
-  <text x="140" y="59" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">GOVERN</text>
-  <text x="128" y="74" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">PolicyEngine</text>
-  <text x="128" y="86" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Default-Deny</text>
-  <text x="128" y="97" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">RWLock FIFO</text>
-  <rect x="238" y="48" width="80" height="52" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
-  <circle cx="248" cy="59" r="2.8" fill="#E86B00" class="n3"/>
-  <text x="256" y="62" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">TOOLS</text>
-  <text x="244" y="77" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">21 Internal</text>
-  <text x="244" y="90" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">17 MCP STDIO</text>
-  <rect x="342" y="48" width="64" height="52" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
-  <circle cx="352" cy="59" r="2.8" fill="#E86B00" class="n4"/>
-  <text x="360" y="62" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">AUDIT</text>
-  <text x="348" y="77" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">SQLite</text>
-  <text x="348" y="90" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">WAL Log</text>
-  <text x="14" y="121" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">8-LAYER ACYCLIC KERNEL · TYPESCRIPT · NODE.JS · ZOD · GEMINI API</text>
+  <defs><pattern id="pSyn_light" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ECEFF3" stroke-width="0.65"/></pattern></defs>
+  <rect width="840" height="156" rx="9" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect width="840" height="156" rx="9" fill="url(#pSyn_light)"/>
+  <text x="20" y="25" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">DWG-02A // Synapse — GOVERNED AI WORKSPACE ARCHITECTURE</text>
+  <text x="820" y="25" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">MAIN: CORE &amp; SECURITY · DEV: GATEWAY &amp; MCP</text>
+  <line x1="20" y1="35" x2="820" y2="35" stroke="#E1E4E8"/>
+  <line x1="154" y1="82" x2="184" y2="82" stroke="#E86B00" stroke-width="1.8" class="flow"/><line x1="328" y1="82" x2="358" y2="82" stroke="#E86B00" stroke-width="1.8" class="flow"/><line x1="494" y1="82" x2="524" y2="82" stroke="#E86B00" stroke-width="1.8" class="flow"/><line x1="668" y1="82" x2="696" y2="82" stroke="#E86B00" stroke-width="1.8" class="flow"/>
+  <g transform="translate(20,48)">
+    <rect width="134" height="70" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#E86B00" class="n1"/>
+    <text x="24" y="22" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">REQUEST</text>
+    
+    <text x="14" y="42" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">CLI / Runtime</text>
+    <text x="14" y="58" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Zod config</text>
+  </g>
+  <g transform="translate(184,48)">
+    <rect width="144" height="70" rx="6" fill="#FFF5EB" stroke="#E86B00" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#E86B00" class="n2"/>
+    <text x="24" y="22" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">SECURITY</text>
+    
+    <text x="14" y="42" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">PolicyEngine</text>
+    <text x="14" y="58" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Default-deny</text>
+  </g>
+  <g transform="translate(358,48)">
+    <rect width="136" height="70" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#E86B00" class="n3"/>
+    <text x="24" y="22" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">CONCURRENCY</text>
+    
+    <text x="14" y="42" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">WorkspaceLock</text>
+    <text x="14" y="58" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">RWLock FIFO</text>
+  </g>
+  <g transform="translate(524,48)">
+    <rect width="144" height="70" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#E86B00" class="n4"/>
+    <text x="24" y="22" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">TYPED TOOLS</text>
+    
+    <text x="14" y="42" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">7 File + 13 Git</text>
+    <text x="14" y="58" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Hook guard</text>
+  </g>
+  <g transform="translate(696,48)">
+    <rect width="124" height="70" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+    <circle cx="14" cy="18" r="3.4" fill="#E86B00" class="n5"/>
+    <text x="24" y="22" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">AUDIT</text>
+    
+    <text x="14" y="42" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">node:sqlite</text>
+    <text x="14" y="58" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Pino stderr</text>
+  </g>
+  <text x="20" y="142" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">ACTIVE DEV: Agent Gateway (Antigravity · Codex · Claude) · Planner DAG · MemoryStore · ContextBridge · 17 MCP Tools</text>
 </svg>

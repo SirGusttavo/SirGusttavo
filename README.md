@@ -1,95 +1,126 @@
 <div align="center">
 
-<!-- HERO — ANIMATED ENGINEERING BLUEPRINT (G2) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/hero-g2.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/hero-g2.svg" />
-  <img src="./assets/blueprint/dark/hero-g2.svg" width="100%" alt="Gustavo Morais — Animated Engineering Blueprint: Software Engineering, Automation, AI &amp; Systems Integration" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/hero-r4.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/hero-r4.svg" />
+  <img src="./assets/blueprint/dark/hero-r4.svg" width="100%" alt="Engineering Systems — Gustavo Morais: Software, Automation, AI &amp; Systems Integration" />
 </picture>
 
 <br/>
 
-<a href="https://the-cube-portfolio.vercel.app"><strong>Portfólio Interativo</strong></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/gustavo-morais-372620321"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-<a href="mailto:gmorais.net@outlook.com?subject=Oportunidade%20Profissional"><strong>gmorais.net@outlook.com</strong></a>
+<p align="center">
+  <a href="https://the-cube-portfolio.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/btn-portfolio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/btn-portfolio.svg" />
+      <img src="./assets/blueprint/dark/btn-portfolio.svg" width="32%" alt="Portfólio 3D — The Cube" />
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/gustavo-morais-372620321">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/btn-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/btn-linkedin.svg" />
+      <img src="./assets/blueprint/dark/btn-linkedin.svg" width="32%" alt="LinkedIn — Gustavo Morais" />
+    </picture>
+  </a>
+  <a href="mailto:gmorais.net@outlook.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/btn-email.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/btn-email.svg" />
+      <img src="./assets/blueprint/dark/btn-email.svg" width="32%" alt="Enviar email para gmorais.net@outlook.com" />
+    </picture>
+  </a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/divider-r4.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/divider-r4.svg" />
+  <img src="./assets/blueprint/dark/divider-r4.svg" width="100%" alt="" />
+</picture>
 
 </div>
 
----
-
-### `01 // ARCHITECTURE STACK — LAYERED INTEGRATION`
+### `01 // ARCHITECTURE STACK`
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/stack-g2.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/stack-g2.svg" />
-    <img src="./assets/blueprint/dark/stack-g2.svg" width="100%" alt="Architecture Stack em 4 camadas conectadas com ícones vetoriais e fluxo de dados" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/stack-r4.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/stack-r4.svg" />
+    <img src="./assets/blueprint/dark/stack-r4.svg" width="100%" alt="Architecture Stack — 6 domínios tecnológicos conectados por barramento central" />
   </picture>
 </div>
 
----
+<br/>
 
-### `02 // PROJECT BLUEPRINTS`
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/divider-r4.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/divider-r4.svg" />
+    <img src="./assets/blueprint/dark/divider-r4.svg" width="100%" alt="" />
+  </picture>
+</div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SirGusttavo/synapse">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-synapse.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-synapse.svg" />
-          <img src="./assets/blueprint/dark/bp-synapse.svg" width="100%" alt="SYNAPSE Technical Blueprint" />
-        </picture>
-      </a>
-      <br/><br/>
-      <strong><a href="https://github.com/SirGusttavo/synapse">SYNAPSE</a></strong> — Execução governada de agentes de IA com <code>PolicyEngine</code> <em>default-deny</em>, <code>WorkspaceLock</code> FIFO, 21 ferramentas internas + 17 MCP STDIO e auditoria <code>node:sqlite</code>. Fases 0–2 na <code>main</code>; branches ativas evoluindo Agent Gateway (Gemini API) e Work Management.<br/>
-      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>SQLite WAL</code> · <code>Zod</code> · <code>MCP</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SirGusttavo/python_automation_process">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-flow.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-flow.svg" />
-          <img src="./assets/blueprint/dark/bp-flow.svg" width="100%" alt="FLOW Technical Blueprint" />
-        </picture>
-      </a>
-      <br/><br/>
-      <strong><a href="https://github.com/SirGusttavo/python_automation_process">FLOW</a></strong> — Suíte de 6 automações industriais (Suzano S.A., 2025–2026): <strong>SAP Bridge</strong> (~1h30 → &lt;15m, &gt;83%), <strong>Lot Miner</strong> (até ~1h → &lt;10m), <strong>Techlyst</strong> (180+ BOMs/h), <strong>PGR Orchestrator</strong> (-90%) e <strong>Prod Forge</strong> (-80%).<br/>
-      <sub><code>Python</code> · <code>SAP GUI</code> · <code>Selenium</code> · <code>pandas</code> · <code>pywin32</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SirGusttavo/python_automation_process/tree/main/Visconf">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-visconf.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-visconf.svg" />
-          <img src="./assets/blueprint/dark/bp-visconf.svg" width="100%" alt="VISCONF Technical Blueprint" />
-        </picture>
-      </a>
-      <br/><br/>
-      <strong><a href="https://github.com/SirGusttavo/python_automation_process/tree/main/Visconf">VISCONF Engine</a></strong> — Explosão automatizada de listas técnicas (BOM) e cálculo de necessidades de insumos e pallets, reduzindo a execução de <strong>~40 min para ~2 min (-95%)</strong>. <strong>5º lugar no Summit PRO+</strong> (em colaboração com João Pedro Gama).<br/>
-      <sub><code>Python</code> · <code>SAP GUI</code> · <code>openpyxl</code> · <code>xlwings</code> · <code>Tkinter</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://the-cube-portfolio.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-the-cube.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-the-cube.svg" />
-          <img src="./assets/blueprint/dark/bp-the-cube.svg" width="100%" alt="The Cube Technical Blueprint" />
-        </picture>
-      </a>
-      <br/><br/>
-      <strong><a href="https://the-cube-portfolio.vercel.app">The Cube</a></strong> — Workspace 3D interativo com cubo modular de 56 blocos, Project Explorer com simulações conceituais do FLOW, terminal CLI integrado, Skill Map e Recruiter Mode. (<a href="https://github.com/SirGusttavo/the-cube-portfolio">código-fonte</a>)<br/>
-      <sub><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>Tailwind</code></sub>
-    </td>
-  </tr>
-</table>
+### `02 // FEATURED SYSTEMS`
+
+#### `SYS-01` · [Synapse](https://github.com/SirGusttavo/synapse) — Autonomous AI Workspace
+
+<div align="center">
+  <a href="https://github.com/SirGusttavo/synapse">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-synapse.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-synapse.svg" />
+      <img src="./assets/blueprint/dark/bp-synapse.svg" width="100%" alt="DWG-02A — Arquitetura do Synapse" />
+    </picture>
+  </a>
+</div>
+
+Plataforma de execução e orquestração governada para agentes de IA em **TypeScript / Node.js**.  
+**`main` (Fases 0–2):** `PolicyEngine` (*default-deny*), `WorkspaceLock` (RWLock FIFO), 7 ferramentas de arquivos + 13 Git e auditoria em `node:sqlite` + Pino. **Em desenvolvimento:** `Agent Gateway` (Antigravity, Codex, Claude), `Planner` DAG, `MemoryStore`, `ContextBridge` e MCP STDIO.
+
+`TypeScript` · `Node.js` · `SQLite` · `Zod` · `Pino` · `Antigravity` · `Codex` · `Claude` · `MCP`
 
 ---
 
-### `03 // CONTEXT & ROADMAP`
+#### `SYS-02` · [VISCONF](https://github.com/SirGusttavo/python_automation_process/tree/main/Visconf) — BOM Explosion & Material Planning Engine
 
-- **Formação:** Graduação em **Ciência de Dados** (2026–2028) · Técnico em **Automação Industrial** · Mogi das Cruzes, SP.
-- **Experiência:** Automação de Processos na **Suzano S.A.** (2025–2026) — desenvolvimento e operação da suíte FLOW e do motor VISCONF.
-- **Em andamento:** Consolidação das etapas avançadas do **SYNAPSE** (Agent Gateway, Work Management e validação com provedores reais) para merge na branch `main`.
+<div align="center">
+  <a href="https://github.com/SirGusttavo/python_automation_process/tree/main/Visconf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-visconf.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-visconf.svg" />
+      <img src="./assets/blueprint/dark/bp-visconf.svg" width="100%" alt="DWG-02B — Fluxo de processamento de BOM do VISCONF" />
+    </picture>
+  </a>
+</div>
+
+Ferramenta em Python para cruzamento de produção, estoque e listas técnicas (BOM) do SAP com geração automatizada de relatórios de insumos e pallets (`SAP + Planilhas → BOM → Necessidades → Materiais → Relatório`). Redução observada de **aproximadamente 40 min para 2 min (95%)**.
+
+`Python` · `SAP GUI Scripting` · `openpyxl` · `xlwings` · `Tkinter`
+
+---
+
+#### `SYS-03` · [The Cube](https://the-cube-portfolio.vercel.app) — Interactive 3D Developer Portfolio
+
+<div align="center">
+  <a href="https://the-cube-portfolio.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/bp-the-cube.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/bp-the-cube.svg" />
+      <img src="./assets/blueprint/dark/bp-the-cube.svg" width="100%" alt="DWG-02C — Arquitetura modular do The Cube" />
+    </picture>
+  </a>
+</div>
+
+Portfólio interativo em 3D com cubo modular de 56 blocos, Project Explorer, terminal CLI integrado, Skill Map e Recruiter Mode. ([Live Demo](https://the-cube-portfolio.vercel.app) · [Código-fonte](https://github.com/SirGusttavo/the-cube-portfolio))
+
+`Next.js` · `React` · `TypeScript` · `Three.js / R3F` · `Tailwind CSS`
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint/dark/footer-r4.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint/light/footer-r4.svg" />
+    <img src="./assets/blueprint/dark/footer-r4.svg" width="100%" alt="Engineering Systems — SirGusttavo" />
+  </picture>
+</div>

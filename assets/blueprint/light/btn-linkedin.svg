@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 46" width="284" height="46">
+  <style>
+    @keyframes dotB { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .dot { animation: dotB 2.8s ease-in-out infinite 0.9s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <rect x="1" y="1" width="282" height="44" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <path d="M 1 11 V 1 H 11" fill="none" stroke="#E86B00" stroke-width="1.5"/>
+  <path d="M 273 45 H 283 V 35" fill="none" stroke="#E86B00" stroke-width="1.5"/>
+  <g transform="translate(16, 15)"><rect x="1" y="1" width="14" height="14" rx="2.5" fill="none" stroke="#E86B00" stroke-width="1.3"/><text x="8" y="11.5" text-anchor="middle" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="800">in</text></g>
+  <text x="42" y="21" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">LINKEDIN</text>
+  <text x="42" y="36" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">gustavo-morais</text>
+  <circle cx="266" cy="23" r="3.2" fill="#E86B00" class="dot"/>
+</svg>

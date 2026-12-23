@@ -57,7 +57,7 @@ jobs:
               for p in svgs:
                   ET.parse(p)
               bp_svgs = sorted((Path("assets") / "blueprint" / theme).glob("*.svg"))
-              assert len(bp_svgs) == 6, f"Expected 6 SVGs in assets/blueprint/{theme}, found {len(bp_svgs)}"
+              assert len(bp_svgs) >= 6, f"Expected >= 6 SVGs in assets/blueprint/{theme}, found {len(bp_svgs)}"
               for p in bp_svgs:
                   ET.parse(p)
           print("All dark & light profile + G2 blueprint SVGs passed XML integrity validation.")
