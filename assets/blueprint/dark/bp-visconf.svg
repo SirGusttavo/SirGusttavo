@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132">
+  <style>
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .flow { stroke-dasharray: 5 5; animation: flowDash 2.6s linear infinite; }
+    .n1 { animation: nodePulse 3.6s ease-in-out infinite 0.0s; }
+    .n2 { animation: nodePulse 3.6s ease-in-out infinite 0.9s; }
+    .n3 { animation: nodePulse 3.6s ease-in-out infinite 1.8s; }
+    .n4 { animation: nodePulse 3.6s ease-in-out infinite 2.7s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs><pattern id="gVis_dark" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#191F27" stroke-width="0.6"/></pattern></defs>
+  <rect width="420" height="132" rx="8" fill="#0E1217" stroke="#2D333B"/>
+  <rect width="420" height="132" rx="8" fill="url(#gVis_dark)"/>
+  <text x="14" y="21" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2">BP-03 // VISCONF · BOM &amp; MATERIAL ENGINE</text>
+  <line x1="14" y1="28" x2="406" y2="28" stroke="#222832"/>
+  <line x1="94" y1="74" x2="126" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <line x1="216" y1="74" x2="246" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <line x1="322" y1="74" x2="342" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <rect x="14" y="46" width="80" height="56" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="24" cy="57" r="2.8" fill="#FF7900" class="n1"/>
+  <text x="32" y="60" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">DATA</text>
+  <text x="20" y="75" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">SAP BOM</text>
+  <text x="20" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Inventory</text>
+  <text x="20" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Prod Plan</text>
+  <rect x="126" y="44" width="90" height="60" rx="5" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.8"/>
+  <circle cx="136" cy="56" r="2.8" fill="#FF7900" class="n2"/>
+  <text x="144" y="59" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">EXPLOSION</text>
+  <text x="132" y="74" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Cross-Check</text>
+  <text x="132" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Material Calc</text>
+  <text x="132" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Pallet Needs</text>
+  <rect x="246" y="48" width="76" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="256" cy="59" r="2.8" fill="#FF7900" class="n3"/>
+  <text x="264" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">REPORT</text>
+  <text x="252" y="77" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">xlwings</text>
+  <text x="252" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Reserves</text>
+  <rect x="342" y="48" width="64" height="52" rx="5" fill="#151A22" stroke="#FF7900" stroke-opacity="0.65"/>
+  <circle cx="352" cy="59" r="2.8" fill="#FF7900" class="n4"/>
+  <text x="360" y="62" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">-95%</text>
+  <text x="348" y="77" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">~40m→2m</text>
+  <text x="348" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.0">5th PRO+</text>
+  <text x="14" y="121" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">5TH PLACE SUMMIT PRO+ · BUILT IN COLLABORATION WITH JOAO PEDRO GAMA</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132">
+  <style>
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .flow { stroke-dasharray: 5 5; animation: flowDash 2.6s linear infinite; }
+    .n1 { animation: nodePulse 3.6s ease-in-out infinite 0.0s; }
+    .n2 { animation: nodePulse 3.6s ease-in-out infinite 0.9s; }
+    .n3 { animation: nodePulse 3.6s ease-in-out infinite 1.8s; }
+    .n4 { animation: nodePulse 3.6s ease-in-out infinite 2.7s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs><pattern id="gSyn_dark" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#191F27" stroke-width="0.6"/></pattern></defs>
+  <rect width="420" height="132" rx="8" fill="#0E1217" stroke="#2D333B"/>
+  <rect width="420" height="132" rx="8" fill="url(#gSyn_dark)"/>
+  <text x="14" y="21" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2">BP-01 // SYNAPSE · AI EXECUTION RUNTIME</text>
+  <line x1="14" y1="28" x2="406" y2="28" stroke="#222832"/>
+  <line x1="88" y1="74" x2="122" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <line x1="206" y1="74" x2="238" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <line x1="318" y1="74" x2="342" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <rect x="14" y="48" width="74" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="24" cy="59" r="2.8" fill="#FF7900" class="n1"/>
+  <text x="32" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">AGENTS</text>
+  <text x="20" y="77" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Gateway</text>
+  <text x="20" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Planner</text>
+  <rect x="122" y="44" width="84" height="60" rx="5" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.8"/>
+  <circle cx="132" cy="56" r="2.8" fill="#FF7900" class="n2"/>
+  <text x="140" y="59" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">GOVERN</text>
+  <text x="128" y="74" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">PolicyEngine</text>
+  <text x="128" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Default-Deny</text>
+  <text x="128" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">RWLock FIFO</text>
+  <rect x="238" y="48" width="80" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="248" cy="59" r="2.8" fill="#FF7900" class="n3"/>
+  <text x="256" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">TOOLS</text>
+  <text x="244" y="77" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">21 Internal</text>
+  <text x="244" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">17 MCP STDIO</text>
+  <rect x="342" y="48" width="64" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="352" cy="59" r="2.8" fill="#FF7900" class="n4"/>
+  <text x="360" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">AUDIT</text>
+  <text x="348" y="77" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">SQLite</text>
+  <text x="348" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">WAL Log</text>
+  <text x="14" y="121" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">8-LAYER ACYCLIC KERNEL · TYPESCRIPT · NODE.JS · ZOD · GEMINI API</text>
+</svg>

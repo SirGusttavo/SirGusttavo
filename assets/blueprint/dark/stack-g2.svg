@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="900" height="326">
+  <style>
+    @keyframes busFlow { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+    @keyframes layerSeq { 0%, 100% { opacity: 0.45; } 25% { opacity: 1; } 50% { opacity: 0.45; } }
+    .bus-flow { stroke-dasharray: 6 6; animation: busFlow 2.4s linear infinite; }
+    .l4-ind { animation: layerSeq 8s ease-in-out infinite 0s; }
+    .l3-ind { animation: layerSeq 8s ease-in-out infinite 2s; }
+    .l2-ind { animation: layerSeq 8s ease-in-out infinite 4s; }
+    .l1-ind { animation: layerSeq 8s ease-in-out infinite 6s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs>
+    <pattern id="stGrid_dark" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#191F27" stroke-width="0.65"/></pattern>
+  </defs>
+  <rect width="900" height="326" rx="10" fill="#0E1217" stroke="#2D333B" stroke-width="1.2"/>
+  <rect width="900" height="326" rx="10" fill="url(#stGrid_dark)"/>
+  <text x="26" y="28" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">FIG 01 // ARCHITECTURE STACK — LAYERED SYSTEM INTEGRATION</text>
+  <text x="874" y="28" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">VERIFIED ACROSS 5 PUBLIC REPOS</text>
+  <line x1="26" y1="39" x2="874" y2="39" stroke="#222832"/>
+
+  <line x1="56" y1="68" x2="56" y2="294" stroke="#2D333B" stroke-width="2"/>
+  <line x1="56" y1="68" x2="56" y2="294" stroke="#FF7900" stroke-width="1.6" class="bus-flow"/>
+  <line x1="876" y1="78" x2="876" y2="286" stroke="#222832" stroke-width="1.2"/>
+  <line x1="876" y1="78" x2="876" y2="286" stroke="#FF7900" stroke-opacity="0.55" stroke-width="1.2" class="bus-flow"/>
+
+  <g>
+    <line x1="56" y1="80" x2="84" y2="80" stroke="#FF7900" stroke-width="1.3"/>
+    <line x1="56" y1="146" x2="84" y2="146" stroke="#FF7900" stroke-width="1.3"/>
+    <line x1="56" y1="212" x2="84" y2="212" stroke="#FF7900" stroke-width="1.3"/>
+    <line x1="56" y1="278" x2="84" y2="278" stroke="#FF7900" stroke-width="1.3"/>
+    <circle cx="56" cy="80" r="4.2" fill="#FF7900" class="l4-ind"/>
+    <circle cx="56" cy="146" r="4.2" fill="#FF7900" class="l3-ind"/>
+    <circle cx="56" cy="212" r="4.2" fill="#FF7900" class="l2-ind"/>
+    <circle cx="56" cy="278" r="4.2" fill="#FF7900" class="l1-ind"/>
+    <text x="42" y="84" text-anchor="end" fill="#9BA3AE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">L4</text>
+    <text x="42" y="150" text-anchor="end" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">L3</text>
+    <text x="42" y="216" text-anchor="end" fill="#9BA3AE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">L2</text>
+    <text x="42" y="282" text-anchor="end" fill="#9BA3AE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">L1</text>
+  </g>
+
+  <rect x="86" y="54" width="778" height="52" rx="6" fill="#151A22" stroke="#30363D"/>
+  <rect x="86" y="54" width="3" height="52" rx="1.5" fill="#FF7900" class="l4-ind"/>
+  <text x="102" y="75" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">INTERFACE LAYER</text>
+  <text x="102" y="92" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Web · 3D · Desktop GUIs</text>
+  <g transform="translate(278,67)">
+      <rect width="94" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><polygon points="7,1 13,4.5 7,8 1,4.5" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M1 4.5v5L7 13l6-3.5v-5" stroke="#8B949E" stroke-width="1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Next.js</text>
+    </g>
+  <g transform="translate(380,67)">
+      <rect width="86" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><polygon points="7,1 13,4.5 7,8 1,4.5" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M1 4.5v5L7 13l6-3.5v-5" stroke="#8B949E" stroke-width="1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">React</text>
+    </g>
+  <g transform="translate(474,67)">
+      <rect width="134" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><polygon points="7,1 13,4.5 7,8 1,4.5" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M1 4.5v5L7 13l6-3.5v-5" stroke="#8B949E" stroke-width="1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Three.js / R3F</text>
+    </g>
+  <g transform="translate(616,67)">
+      <rect width="126" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><rect x="1.5" y="3" width="11" height="8" rx="1.5" stroke="#8B949E" stroke-width="1.1" fill="none"/><line x1="4" y1="7" x2="10" y2="7" stroke="#FF7900" stroke-width="1.3"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Tailwind CSS</text>
+    </g>
+  <g transform="translate(750,67)">
+      <rect width="102" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><rect x="1.5" y="3" width="11" height="8" rx="1.5" stroke="#8B949E" stroke-width="1.1" fill="none"/><line x1="4" y1="7" x2="10" y2="7" stroke="#FF7900" stroke-width="1.3"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Tkinter</text>
+    </g>
+
+  <rect x="86" y="120" width="778" height="52" rx="6" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.65"/>
+  <rect x="86" y="120" width="3" height="52" rx="1.5" fill="#FF7900" class="l3-ind"/>
+  <text x="102" y="141" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">AI &amp; AUTOMATION</text>
+  <text x="102" y="158" fill="#9BA3AE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Agents · ERP · Pipelines</text>
+  <g transform="translate(278,133)">
+      <rect width="114" height="26" rx="4" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.75"/>
+      <g transform="translate(8, 6)"><circle cx="7" cy="7" r="4.5" stroke="#FF7900" stroke-width="1.2" fill="none"/><circle cx="7" cy="7" r="1.8" fill="#FF7900"/></g>
+      <text x="26" y="17" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Gemini API</text>
+    </g>
+  <g transform="translate(400,133)">
+      <rect width="118" height="26" rx="4" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.75"/>
+      <g transform="translate(8, 6)"><circle cx="7" cy="7" r="4.5" stroke="#FF7900" stroke-width="1.2" fill="none"/><circle cx="7" cy="7" r="1.8" fill="#FF7900"/></g>
+      <text x="26" y="17" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">MCP (STDIO)</text>
+    </g>
+  <g transform="translate(526,133)">
+      <rect width="104" height="26" rx="4" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.75"/>
+      <g transform="translate(8, 6)"><circle cx="7" cy="7" r="3" stroke="#FF7900" stroke-width="1.2" fill="none"/><path d="M7 1v2M7 11v2M1 7h2M11 7h2" stroke="#8B949E" stroke-width="1.2"/></g>
+      <text x="26" y="17" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">SAP GUI</text>
+    </g>
+  <g transform="translate(638,133)">
+      <rect width="102" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><circle cx="7" cy="7" r="3" stroke="#FF7900" stroke-width="1.2" fill="none"/><path d="M7 1v2M7 11v2M1 7h2M11 7h2" stroke="#8B949E" stroke-width="1.2"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Selenium</text>
+    </g>
+  <g transform="translate(748,133)">
+      <rect width="104" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><circle cx="7" cy="7" r="3" stroke="#FF7900" stroke-width="1.2" fill="none"/><path d="M7 1v2M7 11v2M1 7h2M11 7h2" stroke="#8B949E" stroke-width="1.2"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">pywin32</text>
+    </g>
+
+  <rect x="86" y="186" width="778" height="52" rx="6" fill="#151A22" stroke="#30363D"/>
+  <rect x="86" y="186" width="3" height="52" rx="1.5" fill="#FF7900" class="l2-ind"/>
+  <text x="102" y="207" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">BACK-END &amp; APIS</text>
+  <text x="102" y="224" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Core Runtime · Contracts</text>
+  <g transform="translate(278,199)">
+      <rect width="96" height="26" rx="4" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.75"/>
+      <g transform="translate(8, 6)"><path d="M4 3L1 7l3 4M10 3l3 4-3 4M8 2L6 12" stroke="#FF7900" stroke-width="1.3" fill="none"/></g>
+      <text x="26" y="17" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Python</text>
+    </g>
+  <g transform="translate(382,199)">
+      <rect width="120" height="26" rx="4" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.75"/>
+      <g transform="translate(8, 6)"><path d="M4 3L1 7l3 4M10 3l3 4-3 4M8 2L6 12" stroke="#FF7900" stroke-width="1.3" fill="none"/></g>
+      <text x="26" y="17" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">TypeScript</text>
+    </g>
+  <g transform="translate(510,199)">
+      <rect width="96" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><rect x="1.5" y="3" width="11" height="8" rx="1.5" stroke="#8B949E" stroke-width="1.1" fill="none"/><line x1="4" y1="7" x2="10" y2="7" stroke="#FF7900" stroke-width="1.3"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Node.js</text>
+    </g>
+  <g transform="translate(614,199)">
+      <rect width="104" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><rect x="1.5" y="3" width="11" height="8" rx="1.5" stroke="#8B949E" stroke-width="1.1" fill="none"/><line x1="4" y1="7" x2="10" y2="7" stroke="#FF7900" stroke-width="1.3"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">REST APIs</text>
+    </g>
+  <g transform="translate(726,199)">
+      <rect width="64" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><path d="M4 3L1 7l3 4M10 3l3 4-3 4M8 2L6 12" stroke="#FF7900" stroke-width="1.3" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">Zod</text>
+    </g>
+  <g transform="translate(796,199)">
+      <rect width="56" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><path d="M4 3L1 7l3 4M10 3l3 4-3 4M8 2L6 12" stroke="#FF7900" stroke-width="1.3" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">SQL</text>
+    </g>
+
+  <rect x="86" y="252" width="778" height="52" rx="6" fill="#151A22" stroke="#30363D"/>
+  <rect x="86" y="252" width="3" height="52" rx="1.5" fill="#FF7900" class="l1-ind"/>
+  <text x="102" y="273" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">DATA &amp; ENG. OPS</text>
+  <text x="102" y="290" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Storage · ETL · CI/CD</text>
+  <g transform="translate(278,265)">
+      <rect width="114" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><ellipse cx="7" cy="3.5" rx="5" ry="2" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M2 3.5v6.5c0 1.1 2.2 2 5 2s5-.9 5-2V3.5" stroke="#8B949E" stroke-width="1.1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">SQLite WAL</text>
+    </g>
+  <g transform="translate(400,265)">
+      <rect width="86" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><ellipse cx="7" cy="3.5" rx="5" ry="2" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M2 3.5v6.5c0 1.1 2.2 2 5 2s5-.9 5-2V3.5" stroke="#8B949E" stroke-width="1.1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">MySQL</text>
+    </g>
+  <g transform="translate(494,265)">
+      <rect width="92" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><ellipse cx="7" cy="3.5" rx="5" ry="2" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M2 3.5v6.5c0 1.1 2.2 2 5 2s5-.9 5-2V3.5" stroke="#8B949E" stroke-width="1.1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">pandas</text>
+    </g>
+  <g transform="translate(594,265)">
+      <rect width="108" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><ellipse cx="7" cy="3.5" rx="5" ry="2" stroke="#FF7900" stroke-width="1.1" fill="none"/><path d="M2 3.5v6.5c0 1.1 2.2 2 5 2s5-.9 5-2V3.5" stroke="#8B949E" stroke-width="1.1" fill="none"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">openpyxl</text>
+    </g>
+  <g transform="translate(710,265)">
+      <rect width="142" height="26" rx="4" fill="#12161D" stroke="#30363D" stroke-opacity="1"/>
+      <g transform="translate(8, 6)"><circle cx="7" cy="7" r="3" stroke="#FF7900" stroke-width="1.2" fill="none"/><path d="M7 1v2M7 11v2M1 7h2M11 7h2" stroke="#8B949E" stroke-width="1.2"/></g>
+      <text x="26" y="17" fill="#D0D7DE" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">GitHub Actions</text>
+    </g>
+</svg>

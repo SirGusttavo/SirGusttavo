@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132">
+  <style>
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .flow { stroke-dasharray: 5 5; animation: flowDash 2.6s linear infinite; }
+    .n1 { animation: nodePulse 3.6s ease-in-out infinite 0.0s; }
+    .n2 { animation: nodePulse 3.6s ease-in-out infinite 0.9s; }
+    .n3 { animation: nodePulse 3.6s ease-in-out infinite 1.8s; }
+    .n4 { animation: nodePulse 3.6s ease-in-out infinite 2.7s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs><pattern id="gFlow_dark" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#191F27" stroke-width="0.6"/></pattern></defs>
+  <rect width="420" height="132" rx="8" fill="#0E1217" stroke="#2D333B"/>
+  <rect width="420" height="132" rx="8" fill="url(#gFlow_dark)"/>
+  <text x="14" y="21" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2">BP-02 // FLOW · 6-MODULE AUTOMATION SUITE</text>
+  <line x1="14" y1="28" x2="406" y2="28" stroke="#222832"/>
+  <line x1="94" y1="74" x2="128" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <line x1="216" y1="74" x2="248" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <line x1="322" y1="74" x2="344" y2="74" stroke="#FF7900" stroke-width="1.4" class="flow"/>
+  <rect x="14" y="46" width="80" height="56" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="24" cy="57" r="2.8" fill="#FF7900" class="n1"/>
+  <text x="32" y="60" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">INPUTS</text>
+  <text x="20" y="75" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">SAP GUI</text>
+  <text x="20" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">SSRS / Web</text>
+  <text x="20" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Excel</text>
+  <rect x="128" y="44" width="88" height="60" rx="5" fill="#1C1712" stroke="#FF7900" stroke-opacity="0.8"/>
+  <circle cx="138" cy="56" r="2.8" fill="#FF7900" class="n2"/>
+  <text x="146" y="59" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">4x WORKERS</text>
+  <text x="134" y="74" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Parallel SAP</text>
+  <text x="134" y="86" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">Selenium Edge</text>
+  <text x="134" y="97" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">pywin32 COM</text>
+  <rect x="248" y="48" width="74" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="258" cy="59" r="2.8" fill="#FF7900" class="n3"/>
+  <text x="266" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">ETL</text>
+  <text x="254" y="77" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">pandas</text>
+  <text x="254" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">openpyxl</text>
+  <rect x="344" y="48" width="62" height="52" rx="5" fill="#151A22" stroke="#30363D"/>
+  <circle cx="354" cy="59" r="2.8" fill="#FF7900" class="n4"/>
+  <text x="362" y="62" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">OUT</text>
+  <text x="350" y="77" fill="#FF7900" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700">&gt;83%</text>
+  <text x="350" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">180+/h</text>
+  <text x="14" y="121" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">SAP BRIDGE · LOT MINER · TECHLYST · PGR · PROD FORGE (SUZANO S.A.)</text>
+</svg>

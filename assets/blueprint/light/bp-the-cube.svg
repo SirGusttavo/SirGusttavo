@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132">
+  <style>
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .flow { stroke-dasharray: 5 5; animation: flowDash 2.6s linear infinite; }
+    .n1 { animation: nodePulse 3.6s ease-in-out infinite 0.0s; }
+    .n2 { animation: nodePulse 3.6s ease-in-out infinite 0.9s; }
+    .n3 { animation: nodePulse 3.6s ease-in-out infinite 1.8s; }
+    .n4 { animation: nodePulse 3.6s ease-in-out infinite 2.7s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs><pattern id="gCube_light" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#EAECEF" stroke-width="0.6"/></pattern></defs>
+  <rect width="420" height="132" rx="8" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect width="420" height="132" rx="8" fill="url(#gCube_light)"/>
+  <text x="14" y="21" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2">BP-04 // THE CUBE · MODULAR 3D WORKSPACE</text>
+  <line x1="14" y1="28" x2="406" y2="28" stroke="#E1E4E8"/>
+  <line x1="102" y1="74" x2="136" y2="74" stroke="#E86B00" stroke-width="1.4" class="flow"/>
+  <line x1="258" y1="74" x2="292" y2="74" stroke="#E86B00" stroke-width="1.4" class="flow"/>
+  <g transform="translate(58, 74)" fill="none">
+    <polygon points="0,-28 24,-14 0,0 -24,-14" stroke="#E86B00" stroke-width="1.2"/>
+    <polygon points="-24,-14 0,0 0,28 -24,14" stroke="#656D76" stroke-width="1"/>
+    <polygon points="24,-14 0,0 0,28 24,14" stroke="#656D76" stroke-width="1"/>
+    <polygon points="0,-16 8,-11 0,-6 -8,-11" fill="#E86B00" class="n1"/>
+    <text x="0" y="38" text-anchor="middle" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.2">56 BLOCKS</text>
+  </g>
+  <rect x="136" y="44" width="122" height="60" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <circle cx="146" cy="56" r="2.8" fill="#E86B00" class="n2"/>
+  <text x="154" y="59" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">MODULES</text>
+  <text x="144" y="74" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Project Explorer</text>
+  <text x="144" y="86" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">CLI · Skill Map</text>
+  <text x="144" y="97" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Recruiter Mode</text>
+  <rect x="292" y="48" width="114" height="52" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <circle cx="302" cy="59" r="2.8" fill="#E86B00" class="n3"/>
+  <text x="310" y="62" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700">DEPLOY</text>
+  <text x="298" y="77" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Next.js + R3F</text>
+  <text x="298" y="90" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5">Live on Vercel</text>
+  <text x="14" y="121" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8">THREE.JS · REACT · TYPESCRIPT · TAILWIND CSS · GITHUB SYNC</text>
+</svg>
