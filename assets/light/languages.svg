@@ -74,8 +74,8 @@
   <rect class="wf-sq" x="125.5" y="134.5" width="11.5" height="11.5" rx="2" fill="#E86B00" style="animation-delay:0.96s"/>
   <rect class="wf-sq" x="140.0" y="134.5" width="11.5" height="11.5" rx="2" fill="#E86B00" style="animation-delay:1.04s"/>
   <rect class="wf-sq" x="154.5" y="134.5" width="11.5" height="11.5" rx="2" fill="#E86B00" style="animation-delay:1.12s"/>
-  <rect class="wf-sq" x="24.0" y="149.0" width="11.5" height="11.5" rx="2" fill="#E86B00" style="animation-delay:0.48s"/>
-  <rect class="wf-sq" x="38.5" y="149.0" width="11.5" height="11.5" rx="2" fill="#E86B00" style="animation-delay:0.56s"/>
+  <rect class="wf-sq" x="24.0" y="149.0" width="11.5" height="11.5" rx="2" fill="#FF8F2B" style="animation-delay:0.48s"/>
+  <rect class="wf-sq" x="38.5" y="149.0" width="11.5" height="11.5" rx="2" fill="#FF8F2B" style="animation-delay:0.56s"/>
   <rect class="wf-sq" x="53.0" y="149.0" width="11.5" height="11.5" rx="2" fill="#FF8F2B" style="animation-delay:0.64s"/>
   <rect class="wf-sq" x="67.5" y="149.0" width="11.5" height="11.5" rx="2" fill="#FF8F2B" style="animation-delay:0.72s"/>
   <rect class="wf-sq" x="82.0" y="149.0" width="11.5" height="11.5" rx="2" fill="#FF8F2B" style="animation-delay:0.80s"/>
@@ -116,10 +116,10 @@
   <rect class="wf-sq" x="154.5" y="192.5" width="11.5" height="11.5" rx="2" fill="#8C959F" style="animation-delay:1.44s"/>
   <rect x="194" y="69" width="9" height="9" rx="2" fill="#E86B00"/>
   <text x="211" y="78" fill="#1F2328" font-size="12" font-weight="600">TypeScript</text>
-  <text x="390" y="78" fill="#57606A" font-size="11.5" text-anchor="end">62%</text>
+  <text x="390" y="78" fill="#57606A" font-size="11.5" text-anchor="end">60%</text>
   <rect x="194" y="98" width="9" height="9" rx="2" fill="#FF8F2B"/>
   <text x="211" y="107" fill="#1F2328" font-size="12" font-weight="600">Python</text>
-  <text x="390" y="107" fill="#57606A" font-size="11.5" text-anchor="end">36%</text>
+  <text x="390" y="107" fill="#57606A" font-size="11.5" text-anchor="end">38%</text>
   <rect x="194" y="127" width="9" height="9" rx="2" fill="#FFB36B"/>
   <text x="211" y="136" fill="#1F2328" font-size="12" font-weight="600">JavaScript</text>
   <text x="390" y="136" fill="#57606A" font-size="11.5" text-anchor="end">1%</text>
