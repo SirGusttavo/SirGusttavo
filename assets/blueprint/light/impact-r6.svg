@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168">
+  <style>
+    @keyframes pDot { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .d1 { animation: pDot 3.2s ease-in-out infinite 0.0s; }
+    .d2 { animation: pDot 3.2s ease-in-out infinite 0.8s; }
+    .d3 { animation: pDot 3.2s ease-in-out infinite 1.6s; }
+    .d4 { animation: pDot 3.2s ease-in-out infinite 2.4s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs><pattern id="impGrid6_light" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ECEFF3" stroke-width="0.65"/></pattern></defs>
+  <rect width="900" height="168" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect width="900" height="168" rx="10" fill="url(#impGrid6_light)"/>
+  <text x="22" y="28" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">DWG-01 // IMPACTO EM ENGENHARIA — RESULTADOS OBSERVADOS</text>
+  <text x="878" y="28" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5">SUÍTE FLOW · VALORES APROXIMADOS</text>
+  <line x1="22" y1="37" x2="878" y2="37" stroke="#E1E4E8"/>
+
+  <g transform="translate(22, 46)">
+    <rect width="204" height="96" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1"/>
+    <circle cx="15" cy="18" r="3" fill="#E86B00" class="d1"/>
+    <text x="26" y="21.5" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">VISCONF</text>
+    <text x="190" y="21.5" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">≈ -95%</text>
+    <text x="14" y="54" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800">~40m → ~2m</text>
+    <rect x="14" y="66" width="176" height="4.5" rx="2.2" fill="#E1E4E8"/>
+    <rect x="14" y="66" width="168" height="4.5" rx="2.2" fill="#E86B00"/>
+    <text x="14" y="85" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Explosão BOM e insumos</text>
+  </g>
+  <g transform="translate(240, 46)">
+    <rect width="204" height="96" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1"/>
+    <circle cx="15" cy="18" r="3" fill="#E86B00" class="d2"/>
+    <text x="26" y="21.5" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">SAP BRIDGE</text>
+    <text x="190" y="21.5" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">&gt;83%</text>
+    <text x="14" y="54" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800">~90m → &lt;15m</text>
+    <rect x="14" y="66" width="176" height="4.5" rx="2.2" fill="#E1E4E8"/>
+    <rect x="14" y="66" width="148" height="4.5" rx="2.2" fill="#E86B00"/>
+    <text x="14" y="85" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Extração SAP paralela</text>
+  </g>
+  <g transform="translate(458, 46)">
+    <rect width="204" height="96" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1"/>
+    <circle cx="15" cy="18" r="3" fill="#E86B00" class="d3"/>
+    <text x="26" y="21.5" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">LOT MINER</text>
+    <text x="190" y="21.5" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">≈ -83%</text>
+    <text x="14" y="54" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800">~1h → &lt;10m</text>
+    <rect x="14" y="66" width="176" height="4.5" rx="2.2" fill="#E1E4E8"/>
+    <rect x="14" y="66" width="146" height="4.5" rx="2.2" fill="#E86B00"/>
+    <text x="14" y="85" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Extração SSRS (~2s/lote)</text>
+  </g>
+  <g transform="translate(676, 46)">
+    <rect width="204" height="96" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1"/>
+    <circle cx="15" cy="18" r="3" fill="#E86B00" class="d4"/>
+    <text x="26" y="21.5" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">TECHLYST</text>
+    <text x="190" y="21.5" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">4x SAP</text>
+    <text x="14" y="54" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800">180+ / hora</text>
+    <rect x="14" y="66" width="176" height="4.5" rx="2.2" fill="#E1E4E8"/>
+    <rect x="14" y="66" width="154" height="4.5" rx="2.2" fill="#E86B00"/>
+    <text x="14" y="85" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9">Materiais processados/h</text>
+  </g>
+
+  <text x="22" y="158" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8">Métricas verificadas nos READMEs dos módulos em SirGusttavo/python_automation_process.</text>
+</svg>
