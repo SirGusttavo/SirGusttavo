@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236">
+  <style>
+    @keyframes rotCW   { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes rotCCW  { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes scanX   { 0% { transform: translateX(0px); opacity: 0.03; } 50% { opacity: 0.11; } 100% { transform: translateX(840px); opacity: 0.03; } }
+    @keyframes floatY  { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes pulse   { 0%, 100% { opacity: 0.50; } 50% { opacity: 1; } }
+    @keyframes packet  { from { stroke-dashoffset: 180; } to { stroke-dashoffset: 0; } }
+    @keyframes barWave { 0%, 100% { transform: scaleY(0.38); } 50% { transform: scaleY(1); } }
+    .rot-cw   { transform-box: fill-box; transform-origin: center; animation: rotCW 24s linear infinite; }
+    .rot-ccw  { transform-box: fill-box; transform-origin: center; animation: rotCCW 14s linear infinite; }
+    .rot-fast { transform-box: fill-box; transform-origin: center; animation: rotCW 10s linear infinite; }
+    .scan     { animation: scanX 7.5s ease-in-out infinite alternate; }
+    .cube-flt { animation: floatY 3.6s ease-in-out infinite; }
+    .p1 { animation: pulse 3.0s ease-in-out infinite 0.0s; }
+    .p2 { animation: pulse 3.0s ease-in-out infinite 1.0s; }
+    .p3 { animation: pulse 3.0s ease-in-out infinite 2.0s; }
+    .sig-pkt { stroke-dasharray: 22 158; animation: packet 2.8s linear infinite; }
+    .w1 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.8s ease-in-out infinite 0.0s; }
+    .w2 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.8s ease-in-out infinite 0.25s; }
+    .w3 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.8s ease-in-out infinite 0.50s; }
+    .w4 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.8s ease-in-out infinite 0.75s; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+
+  </style>
+  <defs>
+    <pattern id="r6Grid_light" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ECEFF3" stroke-width="0.7"/></pattern>
+    <pattern id="r6Maj_light" width="96" height="96" patternUnits="userSpaceOnUse"><rect width="96" height="96" fill="url(#r6Grid_light)"/><path d="M96 0H0V96" fill="none" stroke="#DFE4EA" stroke-width="0.9"/></pattern>
+    <clipPath id="heroClip6_light"><rect x="12" y="40" width="876" height="154" rx="3"/></clipPath>
+  </defs>
+  <rect width="900" height="236" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.3"/>
+  <rect width="900" height="236" rx="10" fill="url(#r6Maj_light)"/>
+  <rect x="12" y="12" width="876" height="212" rx="5" fill="none" stroke="#E1E4E8" stroke-width="1"/>
+
+  <g clip-path="url(#heroClip6_light)">
+    <rect x="12" y="40" width="30" height="154" fill="#E86B00" opacity="0.10" class="scan"/>
+  </g>
+  <g stroke="#E86B00" stroke-width="1.5">
+    <path d="M 12 28 V 12 H 28"/><path d="M 872 12 H 888 V 28"/>
+    <path d="M 12 208 V 224 H 28"/><path d="M 872 224 H 888 V 208"/>
+  </g>
+
+  <!-- Barra Superior PT-BR -->
+  <line x1="12" y1="40" x2="888" y2="40" stroke="#E1E4E8"/>
+  <circle cx="28" cy="26" r="3.5" fill="#E86B00" class="p1"/>
+  <text x="42" y="30" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">ENGENHARIA DE SISTEMAS // ENGINEERING BLUEPRINT</text>
+  <g transform="translate(722, 19)" fill="#E86B00">
+    <rect x="0"  y="2" width="3" height="12" rx="1" class="w1"/>
+    <rect x="5"  y="2" width="3" height="12" rx="1" class="w2"/>
+    <rect x="10" y="2" width="3" height="12" rx="1" class="w3"/>
+    <rect x="15" y="2" width="3" height="12" rx="1" class="w4"/>
+  </g>
+  <text x="872" y="30" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">@SirGusttavo</text>
+
+  <!-- Nome em Destaque Máximo + Frase Única Objetiva -->
+  <text x="34" y="108" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">GUSTAVO MORAIS<tspan fill="#E86B00">.</tspan></text>
+  <line x1="34" y1="124" x2="544" y2="124" stroke="#E1E4E8" stroke-width="1.5"/>
+  <line x1="34" y1="124" x2="544" y2="124" stroke="#FF8F2B" stroke-width="2.4" stroke-linecap="round" class="sig-pkt"/>
+  <rect x="34" y="122.5" width="84" height="3" rx="1.5" fill="#E86B00"/>
+
+  <text x="34" y="154" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">Desenvolvimento de sistemas, automação e orquestração de inteligência artificial.</text>
+  <text x="34" y="178" fill="#E86B00" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">BACK-END · AUTOMAÇÃO OPERACIONAL · AGENTES DE IA · INTEGRAÇÃO</text>
+
+  <!-- Núcleo HUD à Direita -->
+  <g transform="translate(744, 118)">
+    <line x1="-112" y1="0" x2="112" y2="0" stroke="#E1E4E8" stroke-width="0.9"/>
+    <line x1="0" y1="-68" x2="0" y2="68" stroke="#E1E4E8" stroke-width="0.9"/>
+    <g transform="translate(-72, 32)">
+      <g class="rot-fast"><path d="M 17.50,0.00 L 17.33,2.41 L 21.50,4.66 L 20.14,8.86 L 15.44,8.24 L 14.16,10.29 L 12.61,12.14 L 14.65,16.41 L 11.08,19.01 L 7.65,15.74 L 5.41,16.64 L 3.06,17.23 L 2.21,21.89 L -2.21,21.89 L -3.06,17.23 L -5.41,16.64 L -7.65,15.74 L -11.08,19.01 L -14.65,16.41 L -12.61,12.14 L -14.16,10.29 L -15.44,8.24 L -20.14,8.86 L -21.50,4.66 L -17.33,2.41 L -17.50,0.00 L -17.33,-2.41 L -21.50,-4.66 L -20.14,-8.86 L -15.44,-8.24 L -14.16,-10.29 L -12.61,-12.14 L -14.65,-16.41 L -11.08,-19.01 L -7.65,-15.74 L -5.41,-16.64 L -3.06,-17.23 L -2.21,-21.89 L 2.21,-21.89 L 3.06,-17.23 L 5.41,-16.64 L 7.65,-15.74 L 11.08,-19.01 L 14.65,-16.41 L 12.61,-12.14 L 14.16,-10.29 L 15.44,-8.24 L 20.14,-8.86 L 21.50,-4.66 L 17.33,-2.41 Z" fill="none" stroke="#E86B00" stroke-opacity="0.7" stroke-width="1.3"/><circle r="8" fill="none" stroke="#D0D7DE" stroke-width="1.2"/><circle r="3" fill="#E86B00"/></g>
+    </g>
+    <g transform="translate(72, -34)">
+      <g class="rot-ccw"><path d="M 17.50,0.00 L 17.33,2.41 L 21.50,4.66 L 20.14,8.86 L 15.44,8.24 L 14.16,10.29 L 12.61,12.14 L 14.65,16.41 L 11.08,19.01 L 7.65,15.74 L 5.41,16.64 L 3.06,17.23 L 2.21,21.89 L -2.21,21.89 L -3.06,17.23 L -5.41,16.64 L -7.65,15.74 L -11.08,19.01 L -14.65,16.41 L -12.61,12.14 L -14.16,10.29 L -15.44,8.24 L -20.14,8.86 L -21.50,4.66 L -17.33,2.41 L -17.50,0.00 L -17.33,-2.41 L -21.50,-4.66 L -20.14,-8.86 L -15.44,-8.24 L -14.16,-10.29 L -12.61,-12.14 L -14.65,-16.41 L -11.08,-19.01 L -7.65,-15.74 L -5.41,-16.64 L -3.06,-17.23 L -2.21,-21.89 L 2.21,-21.89 L 3.06,-17.23 L 5.41,-16.64 L 7.65,-15.74 L 11.08,-19.01 L 14.65,-16.41 L 12.61,-12.14 L 14.16,-10.29 L 15.44,-8.24 L 20.14,-8.86 L 21.50,-4.66 L 17.33,-2.41 Z" fill="none" stroke="#656D76" stroke-opacity="0.7" stroke-width="1.2"/><circle r="8" fill="none" stroke="#E86B00" stroke-opacity="0.7" stroke-width="1.1"/><circle r="2.8" fill="#E86B00"/></g>
+    </g>
+    <g class="rot-cw">
+      <circle r="64" fill="none" stroke="#D0D7DE" stroke-width="1.2" stroke-dasharray="26 10 8 10"/>
+      <circle r="57" fill="none" stroke="#E86B00" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="18 20 4 14"/>
+      <circle cx="64" cy="0" r="3" fill="#E86B00"/>
+    </g>
+    <g class="rot-ccw"><path d="M 47.00,0.00 L 46.82,4.06 L 53.52,7.19 L 52.20,13.84 L 44.81,14.17 L 43.42,17.99 L 41.71,21.67 L 46.69,27.12 L 42.93,32.76 L 35.98,30.24 L 33.23,33.23 L 30.24,35.98 L 32.76,42.93 L 27.12,46.69 L 21.67,41.71 L 17.99,43.42 L 14.17,44.81 L 13.84,52.20 L 7.19,53.52 L 4.06,46.82 L 0.00,47.00 L -4.06,46.82 L -7.19,53.52 L -13.84,52.20 L -14.17,44.81 L -17.99,43.42 L -21.67,41.71 L -27.12,46.69 L -32.76,42.93 L -30.24,35.98 L -33.23,33.23 L -35.98,30.24 L -42.93,32.76 L -46.69,27.12 L -41.71,21.67 L -43.42,17.99 L -44.81,14.17 L -52.20,13.84 L -53.52,7.19 L -46.82,4.06 L -47.00,0.00 L -46.82,-4.06 L -53.52,-7.19 L -52.20,-13.84 L -44.81,-14.17 L -43.42,-17.99 L -41.71,-21.67 L -46.69,-27.12 L -42.93,-32.76 L -35.98,-30.24 L -33.23,-33.23 L -30.24,-35.98 L -32.76,-42.93 L -27.12,-46.69 L -21.67,-41.71 L -17.99,-43.42 L -14.17,-44.81 L -13.84,-52.20 L -7.19,-53.52 L -4.06,-46.82 L -0.00,-47.00 L 4.06,-46.82 L 7.19,-53.52 L 13.84,-52.20 L 14.17,-44.81 L 17.99,-43.42 L 21.67,-41.71 L 27.12,-46.69 L 32.76,-42.93 L 30.24,-35.98 L 33.23,-33.23 L 35.98,-30.24 L 42.93,-32.76 L 46.69,-27.12 L 41.71,-21.67 L 43.42,-17.99 L 44.81,-14.17 L 52.20,-13.84 L 53.52,-7.19 L 46.82,-4.06 Z" fill="none" stroke="#E86B00" stroke-opacity="0.82" stroke-width="1.3"/></g>
+    <g class="cube-flt">
+      <polygon points="0,-25 22,-12.5 0,0 -22,-12.5" fill="#FFF5EB" stroke="#E86B00" stroke-width="1.5"/>
+      <polygon points="-22,-12.5 0,0 0,25 -22,12.5" fill="#F6F8FA" stroke="#E86B00" stroke-opacity="0.7" stroke-width="1.2"/>
+      <polygon points="22,-12.5 0,0 0,25 22,12.5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+      <polygon points="0,-15 8,-10 0,-5 -8,-10" fill="#E86B00" class="p1"/>
+      <polygon points="-14,-3 -5,2 -5,11 -14,6" fill="#E86B00" opacity="0.85" class="p2"/>
+      <polygon points="14,-3 5,2 5,11 14,6" fill="#FF8F2B" opacity="0.8" class="p3"/>
+    </g>
+  </g>
+
+  <line x1="12" y1="196" x2="888" y2="196" stroke="#E1E4E8"/>
+  <circle cx="28" cy="210" r="3" fill="#E86B00" class="p1"/>
+  <text x="40" y="214" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">SISTEMAS: <tspan fill="#1F2328">Synapse · FLOW · The Cube</tspan>   ·   STACK: <tspan fill="#1F2328">Python · TypeScript · SQL</tspan></text>
+</svg>
